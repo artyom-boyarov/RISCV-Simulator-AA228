@@ -1,248 +1,245 @@
-index,name,config,properties
-0,faults/cache/valid-bit00-stuck-at-0-100.txt,configs/0000.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""valid"", ""rate"": 1.0, ""type"": ""cache""}]"
-1,faults/cache/valid-bit00-stuck-at-1-100.txt,configs/0001.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""valid"", ""rate"": 1.0, ""type"": ""cache""}]"
-2,faults/cache/valid-bit00-bit-flip-100.txt,configs/0002.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""valid"", ""rate"": 1.0, ""type"": ""cache""}]"
-3,faults/cache/valid-bit00-stuck-at-0-50.txt,configs/0003.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""valid"", ""rate"": 0.5, ""type"": ""cache""}]"
-4,faults/cache/valid-bit00-stuck-at-1-50.txt,configs/0004.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""valid"", ""rate"": 0.5, ""type"": ""cache""}]"
-5,faults/cache/valid-bit00-bit-flip-50.txt,configs/0005.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""valid"", ""rate"": 0.5, ""type"": ""cache""}]"
-6,faults/cache/modified-bit00-stuck-at-0-100.txt,configs/0006.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""modified"", ""rate"": 1.0, ""type"": ""cache""}]"
-7,faults/cache/modified-bit00-stuck-at-1-100.txt,configs/0007.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""modified"", ""rate"": 1.0, ""type"": ""cache""}]"
-8,faults/cache/modified-bit00-bit-flip-100.txt,configs/0008.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""modified"", ""rate"": 1.0, ""type"": ""cache""}]"
-9,faults/cache/modified-bit00-stuck-at-0-50.txt,configs/0009.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""modified"", ""rate"": 0.5, ""type"": ""cache""}]"
-10,faults/cache/modified-bit00-stuck-at-1-50.txt,configs/0010.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""modified"", ""rate"": 0.5, ""type"": ""cache""}]"
-11,faults/cache/modified-bit00-bit-flip-50.txt,configs/0011.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""modified"", ""rate"": 0.5, ""type"": ""cache""}]"
-12,faults/cache/tag-bit00-stuck-at-0-100.txt,configs/0012.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-13,faults/cache/tag-bit00-stuck-at-1-100.txt,configs/0013.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-14,faults/cache/tag-bit00-bit-flip-100.txt,configs/0014.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-15,faults/cache/tag-bit00-stuck-at-0-50.txt,configs/0015.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-16,faults/cache/tag-bit00-stuck-at-1-50.txt,configs/0016.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-17,faults/cache/tag-bit00-bit-flip-50.txt,configs/0017.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-18,faults/cache/tag-bit01-stuck-at-0-100.txt,configs/0018.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-19,faults/cache/tag-bit01-stuck-at-1-100.txt,configs/0019.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-20,faults/cache/tag-bit01-bit-flip-100.txt,configs/0020.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-21,faults/cache/tag-bit01-stuck-at-0-50.txt,configs/0021.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-22,faults/cache/tag-bit01-stuck-at-1-50.txt,configs/0022.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-23,faults/cache/tag-bit01-bit-flip-50.txt,configs/0023.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-24,faults/cache/tag-bit02-stuck-at-0-100.txt,configs/0024.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-25,faults/cache/tag-bit02-stuck-at-1-100.txt,configs/0025.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-26,faults/cache/tag-bit02-bit-flip-100.txt,configs/0026.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-27,faults/cache/tag-bit02-stuck-at-0-50.txt,configs/0027.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-28,faults/cache/tag-bit02-stuck-at-1-50.txt,configs/0028.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-29,faults/cache/tag-bit02-bit-flip-50.txt,configs/0029.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-30,faults/cache/tag-bit03-stuck-at-0-100.txt,configs/0030.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-31,faults/cache/tag-bit03-stuck-at-1-100.txt,configs/0031.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-32,faults/cache/tag-bit03-bit-flip-100.txt,configs/0032.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-33,faults/cache/tag-bit03-stuck-at-0-50.txt,configs/0033.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-34,faults/cache/tag-bit03-stuck-at-1-50.txt,configs/0034.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-35,faults/cache/tag-bit03-bit-flip-50.txt,configs/0035.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-36,faults/cache/tag-bit04-stuck-at-0-100.txt,configs/0036.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-37,faults/cache/tag-bit04-stuck-at-1-100.txt,configs/0037.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-38,faults/cache/tag-bit04-bit-flip-100.txt,configs/0038.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-39,faults/cache/tag-bit04-stuck-at-0-50.txt,configs/0039.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-40,faults/cache/tag-bit04-stuck-at-1-50.txt,configs/0040.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-41,faults/cache/tag-bit04-bit-flip-50.txt,configs/0041.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-42,faults/cache/tag-bit05-stuck-at-0-100.txt,configs/0042.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-43,faults/cache/tag-bit05-stuck-at-1-100.txt,configs/0043.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-44,faults/cache/tag-bit05-bit-flip-100.txt,configs/0044.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-45,faults/cache/tag-bit05-stuck-at-0-50.txt,configs/0045.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-46,faults/cache/tag-bit05-stuck-at-1-50.txt,configs/0046.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-47,faults/cache/tag-bit05-bit-flip-50.txt,configs/0047.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-48,faults/cache/tag-bit06-stuck-at-0-100.txt,configs/0048.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-49,faults/cache/tag-bit06-stuck-at-1-100.txt,configs/0049.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-50,faults/cache/tag-bit06-bit-flip-100.txt,configs/0050.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-51,faults/cache/tag-bit06-stuck-at-0-50.txt,configs/0051.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-52,faults/cache/tag-bit06-stuck-at-1-50.txt,configs/0052.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-53,faults/cache/tag-bit06-bit-flip-50.txt,configs/0053.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-54,faults/cache/tag-bit07-stuck-at-0-100.txt,configs/0054.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-55,faults/cache/tag-bit07-stuck-at-1-100.txt,configs/0055.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-56,faults/cache/tag-bit07-bit-flip-100.txt,configs/0056.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-57,faults/cache/tag-bit07-stuck-at-0-50.txt,configs/0057.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-58,faults/cache/tag-bit07-stuck-at-1-50.txt,configs/0058.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-59,faults/cache/tag-bit07-bit-flip-50.txt,configs/0059.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-60,faults/cache/tag-bit08-stuck-at-0-100.txt,configs/0060.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-61,faults/cache/tag-bit08-stuck-at-1-100.txt,configs/0061.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-62,faults/cache/tag-bit08-bit-flip-100.txt,configs/0062.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-63,faults/cache/tag-bit08-stuck-at-0-50.txt,configs/0063.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-64,faults/cache/tag-bit08-stuck-at-1-50.txt,configs/0064.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-65,faults/cache/tag-bit08-bit-flip-50.txt,configs/0065.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-66,faults/cache/tag-bit09-stuck-at-0-100.txt,configs/0066.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-67,faults/cache/tag-bit09-stuck-at-1-100.txt,configs/0067.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-68,faults/cache/tag-bit09-bit-flip-100.txt,configs/0068.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-69,faults/cache/tag-bit09-stuck-at-0-50.txt,configs/0069.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-70,faults/cache/tag-bit09-stuck-at-1-50.txt,configs/0070.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-71,faults/cache/tag-bit09-bit-flip-50.txt,configs/0071.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-72,faults/cache/tag-bit10-stuck-at-0-100.txt,configs/0072.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-73,faults/cache/tag-bit10-stuck-at-1-100.txt,configs/0073.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-74,faults/cache/tag-bit10-bit-flip-100.txt,configs/0074.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-75,faults/cache/tag-bit10-stuck-at-0-50.txt,configs/0075.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-76,faults/cache/tag-bit10-stuck-at-1-50.txt,configs/0076.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-77,faults/cache/tag-bit10-bit-flip-50.txt,configs/0077.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-78,faults/cache/tag-bit11-stuck-at-0-100.txt,configs/0078.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-79,faults/cache/tag-bit11-stuck-at-1-100.txt,configs/0079.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-80,faults/cache/tag-bit11-bit-flip-100.txt,configs/0080.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-81,faults/cache/tag-bit11-stuck-at-0-50.txt,configs/0081.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-82,faults/cache/tag-bit11-stuck-at-1-50.txt,configs/0082.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-83,faults/cache/tag-bit11-bit-flip-50.txt,configs/0083.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-84,faults/cache/tag-bit12-stuck-at-0-100.txt,configs/0084.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-85,faults/cache/tag-bit12-stuck-at-1-100.txt,configs/0085.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-86,faults/cache/tag-bit12-bit-flip-100.txt,configs/0086.txt,"[{""bit"": 12, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-87,faults/cache/tag-bit12-stuck-at-0-50.txt,configs/0087.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-88,faults/cache/tag-bit12-stuck-at-1-50.txt,configs/0088.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-89,faults/cache/tag-bit12-bit-flip-50.txt,configs/0089.txt,"[{""bit"": 12, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-90,faults/cache/tag-bit13-stuck-at-0-100.txt,configs/0090.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-91,faults/cache/tag-bit13-stuck-at-1-100.txt,configs/0091.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-92,faults/cache/tag-bit13-bit-flip-100.txt,configs/0092.txt,"[{""bit"": 13, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-93,faults/cache/tag-bit13-stuck-at-0-50.txt,configs/0093.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-94,faults/cache/tag-bit13-stuck-at-1-50.txt,configs/0094.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-95,faults/cache/tag-bit13-bit-flip-50.txt,configs/0095.txt,"[{""bit"": 13, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-96,faults/cache/tag-bit14-stuck-at-0-100.txt,configs/0096.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-97,faults/cache/tag-bit14-stuck-at-1-100.txt,configs/0097.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-98,faults/cache/tag-bit14-bit-flip-100.txt,configs/0098.txt,"[{""bit"": 14, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-99,faults/cache/tag-bit14-stuck-at-0-50.txt,configs/0099.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-100,faults/cache/tag-bit14-stuck-at-1-50.txt,configs/0100.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-101,faults/cache/tag-bit14-bit-flip-50.txt,configs/0101.txt,"[{""bit"": 14, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-102,faults/cache/tag-bit15-stuck-at-0-100.txt,configs/0102.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-103,faults/cache/tag-bit15-stuck-at-1-100.txt,configs/0103.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-104,faults/cache/tag-bit15-bit-flip-100.txt,configs/0104.txt,"[{""bit"": 15, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-105,faults/cache/tag-bit15-stuck-at-0-50.txt,configs/0105.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-106,faults/cache/tag-bit15-stuck-at-1-50.txt,configs/0106.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-107,faults/cache/tag-bit15-bit-flip-50.txt,configs/0107.txt,"[{""bit"": 15, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-108,faults/cache/tag-bit16-stuck-at-0-100.txt,configs/0108.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-109,faults/cache/tag-bit16-stuck-at-1-100.txt,configs/0109.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-110,faults/cache/tag-bit16-bit-flip-100.txt,configs/0110.txt,"[{""bit"": 16, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-111,faults/cache/tag-bit16-stuck-at-0-50.txt,configs/0111.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-112,faults/cache/tag-bit16-stuck-at-1-50.txt,configs/0112.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-113,faults/cache/tag-bit16-bit-flip-50.txt,configs/0113.txt,"[{""bit"": 16, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-114,faults/cache/tag-bit17-stuck-at-0-100.txt,configs/0114.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-115,faults/cache/tag-bit17-stuck-at-1-100.txt,configs/0115.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-116,faults/cache/tag-bit17-bit-flip-100.txt,configs/0116.txt,"[{""bit"": 17, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-117,faults/cache/tag-bit17-stuck-at-0-50.txt,configs/0117.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-118,faults/cache/tag-bit17-stuck-at-1-50.txt,configs/0118.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-119,faults/cache/tag-bit17-bit-flip-50.txt,configs/0119.txt,"[{""bit"": 17, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-120,faults/cache/tag-bit18-stuck-at-0-100.txt,configs/0120.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-121,faults/cache/tag-bit18-stuck-at-1-100.txt,configs/0121.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-122,faults/cache/tag-bit18-bit-flip-100.txt,configs/0122.txt,"[{""bit"": 18, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-123,faults/cache/tag-bit18-stuck-at-0-50.txt,configs/0123.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-124,faults/cache/tag-bit18-stuck-at-1-50.txt,configs/0124.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-125,faults/cache/tag-bit18-bit-flip-50.txt,configs/0125.txt,"[{""bit"": 18, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-126,faults/cache/tag-bit19-stuck-at-0-100.txt,configs/0126.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-127,faults/cache/tag-bit19-stuck-at-1-100.txt,configs/0127.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-128,faults/cache/tag-bit19-bit-flip-100.txt,configs/0128.txt,"[{""bit"": 19, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-129,faults/cache/tag-bit19-stuck-at-0-50.txt,configs/0129.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-130,faults/cache/tag-bit19-stuck-at-1-50.txt,configs/0130.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-131,faults/cache/tag-bit19-bit-flip-50.txt,configs/0131.txt,"[{""bit"": 19, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-132,faults/cache/tag-bit20-stuck-at-0-100.txt,configs/0132.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-133,faults/cache/tag-bit20-stuck-at-1-100.txt,configs/0133.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-134,faults/cache/tag-bit20-bit-flip-100.txt,configs/0134.txt,"[{""bit"": 20, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-135,faults/cache/tag-bit20-stuck-at-0-50.txt,configs/0135.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-136,faults/cache/tag-bit20-stuck-at-1-50.txt,configs/0136.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-137,faults/cache/tag-bit20-bit-flip-50.txt,configs/0137.txt,"[{""bit"": 20, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-138,faults/cache/tag-bit21-stuck-at-0-100.txt,configs/0138.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-139,faults/cache/tag-bit21-stuck-at-1-100.txt,configs/0139.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-140,faults/cache/tag-bit21-bit-flip-100.txt,configs/0140.txt,"[{""bit"": 21, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-141,faults/cache/tag-bit21-stuck-at-0-50.txt,configs/0141.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-142,faults/cache/tag-bit21-stuck-at-1-50.txt,configs/0142.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-143,faults/cache/tag-bit21-bit-flip-50.txt,configs/0143.txt,"[{""bit"": 21, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-144,faults/cache/tag-bit22-stuck-at-0-100.txt,configs/0144.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-145,faults/cache/tag-bit22-stuck-at-1-100.txt,configs/0145.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-146,faults/cache/tag-bit22-bit-flip-100.txt,configs/0146.txt,"[{""bit"": 22, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-147,faults/cache/tag-bit22-stuck-at-0-50.txt,configs/0147.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-148,faults/cache/tag-bit22-stuck-at-1-50.txt,configs/0148.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-149,faults/cache/tag-bit22-bit-flip-50.txt,configs/0149.txt,"[{""bit"": 22, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-150,faults/cache/tag-bit23-stuck-at-0-100.txt,configs/0150.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-151,faults/cache/tag-bit23-stuck-at-1-100.txt,configs/0151.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-152,faults/cache/tag-bit23-bit-flip-100.txt,configs/0152.txt,"[{""bit"": 23, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-153,faults/cache/tag-bit23-stuck-at-0-50.txt,configs/0153.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-154,faults/cache/tag-bit23-stuck-at-1-50.txt,configs/0154.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-155,faults/cache/tag-bit23-bit-flip-50.txt,configs/0155.txt,"[{""bit"": 23, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-156,faults/cache/tag-bit24-stuck-at-0-100.txt,configs/0156.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-157,faults/cache/tag-bit24-stuck-at-1-100.txt,configs/0157.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-158,faults/cache/tag-bit24-bit-flip-100.txt,configs/0158.txt,"[{""bit"": 24, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]"
-159,faults/cache/tag-bit24-stuck-at-0-50.txt,configs/0159.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-160,faults/cache/tag-bit24-stuck-at-1-50.txt,configs/0160.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-161,faults/cache/tag-bit24-bit-flip-50.txt,configs/0161.txt,"[{""bit"": 24, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]"
-162,faults/cache/id-bit00-stuck-at-0-100.txt,configs/0162.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""id"", ""rate"": 1.0, ""type"": ""cache""}]"
-163,faults/cache/id-bit00-stuck-at-1-100.txt,configs/0163.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""id"", ""rate"": 1.0, ""type"": ""cache""}]"
-164,faults/cache/id-bit00-bit-flip-100.txt,configs/0164.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""id"", ""rate"": 1.0, ""type"": ""cache""}]"
-165,faults/cache/id-bit00-stuck-at-0-50.txt,configs/0165.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""id"", ""rate"": 0.5, ""type"": ""cache""}]"
-166,faults/cache/id-bit00-stuck-at-1-50.txt,configs/0166.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""id"", ""rate"": 0.5, ""type"": ""cache""}]"
-167,faults/cache/id-bit00-bit-flip-50.txt,configs/0167.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""id"", ""rate"": 0.5, ""type"": ""cache""}]"
-168,faults/memory/bit00-stuck-at-0-100.txt,configs/0168.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-169,faults/memory/bit00-stuck-at-1-100.txt,configs/0169.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-170,faults/memory/bit00-bit-flip-100.txt,configs/0170.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-171,faults/memory/bit00-stuck-at-0-50.txt,configs/0171.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-172,faults/memory/bit00-stuck-at-1-50.txt,configs/0172.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-173,faults/memory/bit00-bit-flip-50.txt,configs/0173.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-174,faults/memory/bit01-stuck-at-0-100.txt,configs/0174.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-175,faults/memory/bit01-stuck-at-1-100.txt,configs/0175.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-176,faults/memory/bit01-bit-flip-100.txt,configs/0176.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-177,faults/memory/bit01-stuck-at-0-50.txt,configs/0177.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-178,faults/memory/bit01-stuck-at-1-50.txt,configs/0178.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-179,faults/memory/bit01-bit-flip-50.txt,configs/0179.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-180,faults/memory/bit02-stuck-at-0-100.txt,configs/0180.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-181,faults/memory/bit02-stuck-at-1-100.txt,configs/0181.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-182,faults/memory/bit02-bit-flip-100.txt,configs/0182.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-183,faults/memory/bit02-stuck-at-0-50.txt,configs/0183.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-184,faults/memory/bit02-stuck-at-1-50.txt,configs/0184.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-185,faults/memory/bit02-bit-flip-50.txt,configs/0185.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-186,faults/memory/bit03-stuck-at-0-100.txt,configs/0186.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-187,faults/memory-bit10-stuck-at-1.txt,configs/0187.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-188,faults/memory/bit03-stuck-at-1-100.txt,configs/0188.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-189,faults/memory/bit03-bit-flip-100.txt,configs/0189.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-190,faults/memory/bit03-stuck-at-0-50.txt,configs/0190.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-191,faults/memory/bit03-stuck-at-1-50.txt,configs/0191.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-192,faults/memory/bit03-bit-flip-50.txt,configs/0192.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-193,faults/memory/bit04-stuck-at-0-100.txt,configs/0193.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-194,faults/memory/bit04-stuck-at-1-100.txt,configs/0194.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-195,faults/memory/bit04-bit-flip-100.txt,configs/0195.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-196,faults/memory/bit04-stuck-at-0-50.txt,configs/0196.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-197,faults/memory/bit04-stuck-at-1-50.txt,configs/0197.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-198,faults/memory/bit04-bit-flip-50.txt,configs/0198.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-199,faults/memory/bit05-stuck-at-0-100.txt,configs/0199.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-200,faults/memory/bit05-stuck-at-1-100.txt,configs/0200.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-201,faults/memory/bit05-bit-flip-100.txt,configs/0201.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-202,faults/memory/bit05-stuck-at-0-50.txt,configs/0202.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-203,faults/memory/bit05-stuck-at-1-50.txt,configs/0203.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-204,faults/memory/bit05-bit-flip-50.txt,configs/0204.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-205,faults/memory/bit06-stuck-at-0-100.txt,configs/0205.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-206,faults/memory/bit06-stuck-at-1-100.txt,configs/0206.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-207,faults/memory/bit06-bit-flip-100.txt,configs/0207.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-208,faults/memory/bit06-stuck-at-0-50.txt,configs/0208.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-209,faults/memory/bit06-stuck-at-1-50.txt,configs/0209.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-210,faults/memory/bit06-bit-flip-50.txt,configs/0210.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-211,faults/memory/bit07-stuck-at-0-100.txt,configs/0211.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-212,faults/memory/bit07-stuck-at-1-100.txt,configs/0212.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-213,faults/memory/bit07-bit-flip-100.txt,configs/0213.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-214,faults/memory/bit07-stuck-at-0-50.txt,configs/0214.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-215,faults/memory/bit07-stuck-at-1-50.txt,configs/0215.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-216,faults/memory/bit07-bit-flip-50.txt,configs/0216.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-217,faults/memory/bit08-stuck-at-0-100.txt,configs/0217.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-218,faults/memory/bit08-stuck-at-1-100.txt,configs/0218.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-219,faults/memory/bit08-bit-flip-100.txt,configs/0219.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-220,faults/memory/bit08-stuck-at-0-50.txt,configs/0220.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-221,faults/memory/bit08-stuck-at-1-50.txt,configs/0221.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-222,faults/memory/bit08-bit-flip-50.txt,configs/0222.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-223,faults/memory/bit09-stuck-at-0-100.txt,configs/0223.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-224,faults/memory/bit09-stuck-at-1-100.txt,configs/0224.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-225,faults/memory/bit09-bit-flip-100.txt,configs/0225.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-226,faults/memory/bit09-stuck-at-0-50.txt,configs/0226.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-227,faults/memory/bit09-stuck-at-1-50.txt,configs/0227.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-228,faults/memory/bit09-bit-flip-50.txt,configs/0228.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-229,faults/memory/bit10-stuck-at-0-100.txt,configs/0229.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-230,faults/memory/bit10-stuck-at-1-100.txt,configs/0230.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-231,faults/memory/bit10-bit-flip-100.txt,configs/0231.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-232,faults/memory/bit10-stuck-at-0-50.txt,configs/0232.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-233,faults/memory/bit10-stuck-at-1-50.txt,configs/0233.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-234,faults/memory/bit10-bit-flip-50.txt,configs/0234.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-235,faults/memory-bit11-stuck-at-0.txt,configs/0235.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-236,faults/memory/bit11-stuck-at-0-100.txt,configs/0236.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]"
-237,faults/memory-bit11-stuck-at-1.txt,configs/0237.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-238,faults/memory/bit11-stuck-at-1-100.txt,configs/0238.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]"
-239,faults/memory/bit11-bit-flip-100.txt,configs/0239.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]"
-240,faults/memory/bit11-stuck-at-0-50.txt,configs/0240.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]"
-241,faults/memory/bit11-stuck-at-1-50.txt,configs/0241.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]"
-242,faults/memory-bit11-flip.txt,configs/0242.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-243,faults/memory/bit11-bit-flip-50.txt,configs/0243.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]"
-244,faults/branch-predictor-100-percent.txt,configs/0244.txt,"[{""rate"": 1.0, ""type"": ""branch""}]"
-245,faults/branch-predictor-50-percent.txt,configs/0245.txt,"[{""rate"": 0.5, ""type"": ""branch""}]"
-246,no_fault,,[]
+index,name,config,properties,runs
+0,faults/cache/valid-bit00-stuck-at-0-100.txt,configs/0000.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""valid"", ""rate"": 1.0, ""type"": ""cache""}]",10
+1,faults/cache/valid-bit00-stuck-at-1-100.txt,configs/0001.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""valid"", ""rate"": 1.0, ""type"": ""cache""}]",10
+2,faults/cache/valid-bit00-bit-flip-100.txt,configs/0002.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""valid"", ""rate"": 1.0, ""type"": ""cache""}]",10
+3,faults/cache/valid-bit00-stuck-at-0-50.txt,configs/0003.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""valid"", ""rate"": 0.5, ""type"": ""cache""}]",10
+4,faults/cache/valid-bit00-stuck-at-1-50.txt,configs/0004.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""valid"", ""rate"": 0.5, ""type"": ""cache""}]",10
+5,faults/cache/valid-bit00-bit-flip-50.txt,configs/0005.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""valid"", ""rate"": 0.5, ""type"": ""cache""}]",10
+6,faults/cache/modified-bit00-stuck-at-0-100.txt,configs/0006.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""modified"", ""rate"": 1.0, ""type"": ""cache""}]",10
+7,faults/cache/modified-bit00-stuck-at-1-100.txt,configs/0007.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""modified"", ""rate"": 1.0, ""type"": ""cache""}]",10
+8,faults/cache/modified-bit00-bit-flip-100.txt,configs/0008.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""modified"", ""rate"": 1.0, ""type"": ""cache""}]",10
+9,faults/cache/modified-bit00-stuck-at-0-50.txt,configs/0009.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""modified"", ""rate"": 0.5, ""type"": ""cache""}]",10
+10,faults/cache/modified-bit00-stuck-at-1-50.txt,configs/0010.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""modified"", ""rate"": 0.5, ""type"": ""cache""}]",10
+11,faults/cache/modified-bit00-bit-flip-50.txt,configs/0011.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""modified"", ""rate"": 0.5, ""type"": ""cache""}]",10
+12,faults/cache/tag-bit00-stuck-at-0-100.txt,configs/0012.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+13,faults/cache/tag-bit00-stuck-at-1-100.txt,configs/0013.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+14,faults/cache/tag-bit00-bit-flip-100.txt,configs/0014.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+15,faults/cache/tag-bit00-stuck-at-0-50.txt,configs/0015.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+16,faults/cache/tag-bit00-stuck-at-1-50.txt,configs/0016.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+17,faults/cache/tag-bit00-bit-flip-50.txt,configs/0017.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+18,faults/cache/tag-bit01-stuck-at-0-100.txt,configs/0018.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+19,faults/cache/tag-bit01-stuck-at-1-100.txt,configs/0019.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+20,faults/cache/tag-bit01-bit-flip-100.txt,configs/0020.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+21,faults/cache/tag-bit01-stuck-at-0-50.txt,configs/0021.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+22,faults/cache/tag-bit01-stuck-at-1-50.txt,configs/0022.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+23,faults/cache/tag-bit01-bit-flip-50.txt,configs/0023.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+24,faults/cache/tag-bit02-stuck-at-0-100.txt,configs/0024.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+25,faults/cache/tag-bit02-stuck-at-1-100.txt,configs/0025.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+26,faults/cache/tag-bit02-bit-flip-100.txt,configs/0026.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+27,faults/cache/tag-bit02-stuck-at-0-50.txt,configs/0027.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+28,faults/cache/tag-bit02-stuck-at-1-50.txt,configs/0028.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+29,faults/cache/tag-bit02-bit-flip-50.txt,configs/0029.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+30,faults/cache/tag-bit03-stuck-at-0-100.txt,configs/0030.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+31,faults/cache/tag-bit03-stuck-at-1-100.txt,configs/0031.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+32,faults/cache/tag-bit03-bit-flip-100.txt,configs/0032.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+33,faults/cache/tag-bit03-stuck-at-0-50.txt,configs/0033.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+34,faults/cache/tag-bit03-stuck-at-1-50.txt,configs/0034.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+35,faults/cache/tag-bit03-bit-flip-50.txt,configs/0035.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+36,faults/cache/tag-bit04-stuck-at-0-100.txt,configs/0036.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+37,faults/cache/tag-bit04-stuck-at-1-100.txt,configs/0037.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+38,faults/cache/tag-bit04-bit-flip-100.txt,configs/0038.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+39,faults/cache/tag-bit04-stuck-at-0-50.txt,configs/0039.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+40,faults/cache/tag-bit04-stuck-at-1-50.txt,configs/0040.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+41,faults/cache/tag-bit04-bit-flip-50.txt,configs/0041.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+42,faults/cache/tag-bit05-stuck-at-0-100.txt,configs/0042.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+43,faults/cache/tag-bit05-stuck-at-1-100.txt,configs/0043.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+44,faults/cache/tag-bit05-bit-flip-100.txt,configs/0044.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+45,faults/cache/tag-bit05-stuck-at-0-50.txt,configs/0045.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+46,faults/cache/tag-bit05-stuck-at-1-50.txt,configs/0046.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+47,faults/cache/tag-bit05-bit-flip-50.txt,configs/0047.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+48,faults/cache/tag-bit06-stuck-at-0-100.txt,configs/0048.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+49,faults/cache/tag-bit06-stuck-at-1-100.txt,configs/0049.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+50,faults/cache/tag-bit06-bit-flip-100.txt,configs/0050.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+51,faults/cache/tag-bit06-stuck-at-0-50.txt,configs/0051.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+52,faults/cache/tag-bit06-stuck-at-1-50.txt,configs/0052.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+53,faults/cache/tag-bit06-bit-flip-50.txt,configs/0053.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+54,faults/cache/tag-bit07-stuck-at-0-100.txt,configs/0054.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+55,faults/cache/tag-bit07-stuck-at-1-100.txt,configs/0055.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+56,faults/cache/tag-bit07-bit-flip-100.txt,configs/0056.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+57,faults/cache/tag-bit07-stuck-at-0-50.txt,configs/0057.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+58,faults/cache/tag-bit07-stuck-at-1-50.txt,configs/0058.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+59,faults/cache/tag-bit07-bit-flip-50.txt,configs/0059.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+60,faults/cache/tag-bit08-stuck-at-0-100.txt,configs/0060.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+61,faults/cache/tag-bit08-stuck-at-1-100.txt,configs/0061.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+62,faults/cache/tag-bit08-bit-flip-100.txt,configs/0062.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+63,faults/cache/tag-bit08-stuck-at-0-50.txt,configs/0063.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+64,faults/cache/tag-bit08-stuck-at-1-50.txt,configs/0064.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+65,faults/cache/tag-bit08-bit-flip-50.txt,configs/0065.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+66,faults/cache/tag-bit09-stuck-at-0-100.txt,configs/0066.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+67,faults/cache/tag-bit09-stuck-at-1-100.txt,configs/0067.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+68,faults/cache/tag-bit09-bit-flip-100.txt,configs/0068.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+69,faults/cache/tag-bit09-stuck-at-0-50.txt,configs/0069.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+70,faults/cache/tag-bit09-stuck-at-1-50.txt,configs/0070.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+71,faults/cache/tag-bit09-bit-flip-50.txt,configs/0071.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+72,faults/cache/tag-bit10-stuck-at-0-100.txt,configs/0072.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+73,faults/cache/tag-bit10-stuck-at-1-100.txt,configs/0073.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+74,faults/cache/tag-bit10-bit-flip-100.txt,configs/0074.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+75,faults/cache/tag-bit10-stuck-at-0-50.txt,configs/0075.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+76,faults/cache/tag-bit10-stuck-at-1-50.txt,configs/0076.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+77,faults/cache/tag-bit10-bit-flip-50.txt,configs/0077.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+78,faults/cache/tag-bit11-stuck-at-0-100.txt,configs/0078.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+79,faults/cache/tag-bit11-stuck-at-1-100.txt,configs/0079.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+80,faults/cache/tag-bit11-bit-flip-100.txt,configs/0080.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+81,faults/cache/tag-bit11-stuck-at-0-50.txt,configs/0081.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+82,faults/cache/tag-bit11-stuck-at-1-50.txt,configs/0082.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+83,faults/cache/tag-bit11-bit-flip-50.txt,configs/0083.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+84,faults/cache/tag-bit12-stuck-at-0-100.txt,configs/0084.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+85,faults/cache/tag-bit12-stuck-at-1-100.txt,configs/0085.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+86,faults/cache/tag-bit12-bit-flip-100.txt,configs/0086.txt,"[{""bit"": 12, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+87,faults/cache/tag-bit12-stuck-at-0-50.txt,configs/0087.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+88,faults/cache/tag-bit12-stuck-at-1-50.txt,configs/0088.txt,"[{""bit"": 12, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+89,faults/cache/tag-bit12-bit-flip-50.txt,configs/0089.txt,"[{""bit"": 12, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+90,faults/cache/tag-bit13-stuck-at-0-100.txt,configs/0090.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+91,faults/cache/tag-bit13-stuck-at-1-100.txt,configs/0091.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+92,faults/cache/tag-bit13-bit-flip-100.txt,configs/0092.txt,"[{""bit"": 13, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+93,faults/cache/tag-bit13-stuck-at-0-50.txt,configs/0093.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+94,faults/cache/tag-bit13-stuck-at-1-50.txt,configs/0094.txt,"[{""bit"": 13, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+95,faults/cache/tag-bit13-bit-flip-50.txt,configs/0095.txt,"[{""bit"": 13, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+96,faults/cache/tag-bit14-stuck-at-0-100.txt,configs/0096.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+97,faults/cache/tag-bit14-stuck-at-1-100.txt,configs/0097.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+98,faults/cache/tag-bit14-bit-flip-100.txt,configs/0098.txt,"[{""bit"": 14, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+99,faults/cache/tag-bit14-stuck-at-0-50.txt,configs/0099.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+100,faults/cache/tag-bit14-stuck-at-1-50.txt,configs/0100.txt,"[{""bit"": 14, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+101,faults/cache/tag-bit14-bit-flip-50.txt,configs/0101.txt,"[{""bit"": 14, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+102,faults/cache/tag-bit15-stuck-at-0-100.txt,configs/0102.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+103,faults/cache/tag-bit15-stuck-at-1-100.txt,configs/0103.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+104,faults/cache/tag-bit15-bit-flip-100.txt,configs/0104.txt,"[{""bit"": 15, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+105,faults/cache/tag-bit15-stuck-at-0-50.txt,configs/0105.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+106,faults/cache/tag-bit15-stuck-at-1-50.txt,configs/0106.txt,"[{""bit"": 15, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+107,faults/cache/tag-bit15-bit-flip-50.txt,configs/0107.txt,"[{""bit"": 15, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+108,faults/cache/tag-bit16-stuck-at-0-100.txt,configs/0108.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+109,faults/cache/tag-bit16-stuck-at-1-100.txt,configs/0109.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+110,faults/cache/tag-bit16-bit-flip-100.txt,configs/0110.txt,"[{""bit"": 16, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+111,faults/cache/tag-bit16-stuck-at-0-50.txt,configs/0111.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+112,faults/cache/tag-bit16-stuck-at-1-50.txt,configs/0112.txt,"[{""bit"": 16, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+113,faults/cache/tag-bit16-bit-flip-50.txt,configs/0113.txt,"[{""bit"": 16, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+114,faults/cache/tag-bit17-stuck-at-0-100.txt,configs/0114.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+115,faults/cache/tag-bit17-stuck-at-1-100.txt,configs/0115.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+116,faults/cache/tag-bit17-bit-flip-100.txt,configs/0116.txt,"[{""bit"": 17, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+117,faults/cache/tag-bit17-stuck-at-0-50.txt,configs/0117.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+118,faults/cache/tag-bit17-stuck-at-1-50.txt,configs/0118.txt,"[{""bit"": 17, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+119,faults/cache/tag-bit17-bit-flip-50.txt,configs/0119.txt,"[{""bit"": 17, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+120,faults/cache/tag-bit18-stuck-at-0-100.txt,configs/0120.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+121,faults/cache/tag-bit18-stuck-at-1-100.txt,configs/0121.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+122,faults/cache/tag-bit18-bit-flip-100.txt,configs/0122.txt,"[{""bit"": 18, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+123,faults/cache/tag-bit18-stuck-at-0-50.txt,configs/0123.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+124,faults/cache/tag-bit18-stuck-at-1-50.txt,configs/0124.txt,"[{""bit"": 18, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+125,faults/cache/tag-bit18-bit-flip-50.txt,configs/0125.txt,"[{""bit"": 18, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+126,faults/cache/tag-bit19-stuck-at-0-100.txt,configs/0126.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+127,faults/cache/tag-bit19-stuck-at-1-100.txt,configs/0127.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+128,faults/cache/tag-bit19-bit-flip-100.txt,configs/0128.txt,"[{""bit"": 19, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+129,faults/cache/tag-bit19-stuck-at-0-50.txt,configs/0129.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+130,faults/cache/tag-bit19-stuck-at-1-50.txt,configs/0130.txt,"[{""bit"": 19, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+131,faults/cache/tag-bit19-bit-flip-50.txt,configs/0131.txt,"[{""bit"": 19, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+132,faults/cache/tag-bit20-stuck-at-0-100.txt,configs/0132.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+133,faults/cache/tag-bit20-stuck-at-1-100.txt,configs/0133.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+134,faults/cache/tag-bit20-bit-flip-100.txt,configs/0134.txt,"[{""bit"": 20, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+135,faults/cache/tag-bit20-stuck-at-0-50.txt,configs/0135.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+136,faults/cache/tag-bit20-stuck-at-1-50.txt,configs/0136.txt,"[{""bit"": 20, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+137,faults/cache/tag-bit20-bit-flip-50.txt,configs/0137.txt,"[{""bit"": 20, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+138,faults/cache/tag-bit21-stuck-at-0-100.txt,configs/0138.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+139,faults/cache/tag-bit21-stuck-at-1-100.txt,configs/0139.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+140,faults/cache/tag-bit21-bit-flip-100.txt,configs/0140.txt,"[{""bit"": 21, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+141,faults/cache/tag-bit21-stuck-at-0-50.txt,configs/0141.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+142,faults/cache/tag-bit21-stuck-at-1-50.txt,configs/0142.txt,"[{""bit"": 21, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+143,faults/cache/tag-bit21-bit-flip-50.txt,configs/0143.txt,"[{""bit"": 21, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+144,faults/cache/tag-bit22-stuck-at-0-100.txt,configs/0144.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+145,faults/cache/tag-bit22-stuck-at-1-100.txt,configs/0145.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+146,faults/cache/tag-bit22-bit-flip-100.txt,configs/0146.txt,"[{""bit"": 22, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+147,faults/cache/tag-bit22-stuck-at-0-50.txt,configs/0147.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+148,faults/cache/tag-bit22-stuck-at-1-50.txt,configs/0148.txt,"[{""bit"": 22, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+149,faults/cache/tag-bit22-bit-flip-50.txt,configs/0149.txt,"[{""bit"": 22, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+150,faults/cache/tag-bit23-stuck-at-0-100.txt,configs/0150.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+151,faults/cache/tag-bit23-stuck-at-1-100.txt,configs/0151.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+152,faults/cache/tag-bit23-bit-flip-100.txt,configs/0152.txt,"[{""bit"": 23, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+153,faults/cache/tag-bit23-stuck-at-0-50.txt,configs/0153.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+154,faults/cache/tag-bit23-stuck-at-1-50.txt,configs/0154.txt,"[{""bit"": 23, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+155,faults/cache/tag-bit23-bit-flip-50.txt,configs/0155.txt,"[{""bit"": 23, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+156,faults/cache/tag-bit24-stuck-at-0-100.txt,configs/0156.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+157,faults/cache/tag-bit24-stuck-at-1-100.txt,configs/0157.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+158,faults/cache/tag-bit24-bit-flip-100.txt,configs/0158.txt,"[{""bit"": 24, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 1.0, ""type"": ""cache""}]",10
+159,faults/cache/tag-bit24-stuck-at-0-50.txt,configs/0159.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_0"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+160,faults/cache/tag-bit24-stuck-at-1-50.txt,configs/0160.txt,"[{""bit"": 24, ""fault"": ""STUCK_AT_1"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+161,faults/cache/tag-bit24-bit-flip-50.txt,configs/0161.txt,"[{""bit"": 24, ""fault"": ""BIT_FLIP"", ""field"": ""tag"", ""rate"": 0.5, ""type"": ""cache""}]",10
+162,faults/cache/id-bit00-stuck-at-0-100.txt,configs/0162.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""id"", ""rate"": 1.0, ""type"": ""cache""}]",10
+163,faults/cache/id-bit00-stuck-at-1-100.txt,configs/0163.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""id"", ""rate"": 1.0, ""type"": ""cache""}]",10
+164,faults/cache/id-bit00-bit-flip-100.txt,configs/0164.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""id"", ""rate"": 1.0, ""type"": ""cache""}]",10
+165,faults/cache/id-bit00-stuck-at-0-50.txt,configs/0165.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""field"": ""id"", ""rate"": 0.5, ""type"": ""cache""}]",10
+166,faults/cache/id-bit00-stuck-at-1-50.txt,configs/0166.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""field"": ""id"", ""rate"": 0.5, ""type"": ""cache""}]",10
+167,faults/cache/id-bit00-bit-flip-50.txt,configs/0167.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""field"": ""id"", ""rate"": 0.5, ""type"": ""cache""}]",10
+168,faults/memory/bit00-stuck-at-0-100.txt,configs/0168.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+169,faults/memory/bit00-stuck-at-1-100.txt,configs/0169.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+170,faults/memory/bit00-bit-flip-100.txt,configs/0170.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+171,faults/memory/bit00-stuck-at-0-50.txt,configs/0171.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+172,faults/memory/bit00-stuck-at-1-50.txt,configs/0172.txt,"[{""bit"": 0, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+173,faults/memory/bit00-bit-flip-50.txt,configs/0173.txt,"[{""bit"": 0, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+174,faults/memory/bit01-stuck-at-0-100.txt,configs/0174.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+175,faults/memory/bit01-stuck-at-1-100.txt,configs/0175.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+176,faults/memory/bit01-bit-flip-100.txt,configs/0176.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+177,faults/memory/bit01-stuck-at-0-50.txt,configs/0177.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+178,faults/memory/bit01-stuck-at-1-50.txt,configs/0178.txt,"[{""bit"": 1, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+179,faults/memory/bit01-bit-flip-50.txt,configs/0179.txt,"[{""bit"": 1, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+180,faults/memory/bit02-stuck-at-0-100.txt,configs/0180.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+181,faults/memory/bit02-stuck-at-1-100.txt,configs/0181.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+182,faults/memory/bit02-bit-flip-100.txt,configs/0182.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+183,faults/memory/bit02-stuck-at-0-50.txt,configs/0183.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+184,faults/memory/bit02-stuck-at-1-50.txt,configs/0184.txt,"[{""bit"": 2, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+185,faults/memory/bit02-bit-flip-50.txt,configs/0185.txt,"[{""bit"": 2, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+186,faults/memory/bit03-stuck-at-0-100.txt,configs/0186.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+187,faults/memory/bit03-stuck-at-1-100.txt,configs/0187.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+188,faults/memory/bit03-bit-flip-100.txt,configs/0188.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+189,faults/memory/bit03-stuck-at-0-50.txt,configs/0189.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+190,faults/memory/bit03-stuck-at-1-50.txt,configs/0190.txt,"[{""bit"": 3, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+191,faults/memory/bit03-bit-flip-50.txt,configs/0191.txt,"[{""bit"": 3, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+192,faults/memory/bit04-stuck-at-0-100.txt,configs/0192.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+193,faults/memory/bit04-stuck-at-1-100.txt,configs/0193.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+194,faults/memory/bit04-bit-flip-100.txt,configs/0194.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+195,faults/memory/bit04-stuck-at-0-50.txt,configs/0195.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+196,faults/memory/bit04-stuck-at-1-50.txt,configs/0196.txt,"[{""bit"": 4, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+197,faults/memory/bit04-bit-flip-50.txt,configs/0197.txt,"[{""bit"": 4, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+198,faults/memory/bit05-stuck-at-0-100.txt,configs/0198.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+199,faults/memory/bit05-stuck-at-1-100.txt,configs/0199.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+200,faults/memory/bit05-bit-flip-100.txt,configs/0200.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+201,faults/memory/bit05-stuck-at-0-50.txt,configs/0201.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+202,faults/memory/bit05-stuck-at-1-50.txt,configs/0202.txt,"[{""bit"": 5, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+203,faults/memory/bit05-bit-flip-50.txt,configs/0203.txt,"[{""bit"": 5, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+204,faults/memory/bit06-stuck-at-0-100.txt,configs/0204.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+205,faults/memory/bit06-stuck-at-1-100.txt,configs/0205.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+206,faults/memory/bit06-bit-flip-100.txt,configs/0206.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+207,faults/memory/bit06-stuck-at-0-50.txt,configs/0207.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+208,faults/memory/bit06-stuck-at-1-50.txt,configs/0208.txt,"[{""bit"": 6, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+209,faults/memory/bit06-bit-flip-50.txt,configs/0209.txt,"[{""bit"": 6, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+210,faults/memory/bit07-stuck-at-0-100.txt,configs/0210.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+211,faults/memory/bit07-stuck-at-1-100.txt,configs/0211.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+212,faults/memory/bit07-bit-flip-100.txt,configs/0212.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+213,faults/memory/bit07-stuck-at-0-50.txt,configs/0213.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+214,faults/memory/bit07-stuck-at-1-50.txt,configs/0214.txt,"[{""bit"": 7, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+215,faults/memory/bit07-bit-flip-50.txt,configs/0215.txt,"[{""bit"": 7, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+216,faults/memory/bit08-stuck-at-0-100.txt,configs/0216.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+217,faults/memory/bit08-stuck-at-1-100.txt,configs/0217.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+218,faults/memory/bit08-bit-flip-100.txt,configs/0218.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+219,faults/memory/bit08-stuck-at-0-50.txt,configs/0219.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+220,faults/memory/bit08-stuck-at-1-50.txt,configs/0220.txt,"[{""bit"": 8, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+221,faults/memory/bit08-bit-flip-50.txt,configs/0221.txt,"[{""bit"": 8, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+222,faults/memory/bit09-stuck-at-0-100.txt,configs/0222.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+223,faults/memory/bit09-stuck-at-1-100.txt,configs/0223.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+224,faults/memory/bit09-bit-flip-100.txt,configs/0224.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+225,faults/memory/bit09-stuck-at-0-50.txt,configs/0225.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+226,faults/memory/bit09-stuck-at-1-50.txt,configs/0226.txt,"[{""bit"": 9, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+227,faults/memory/bit09-bit-flip-50.txt,configs/0227.txt,"[{""bit"": 9, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+228,faults/memory/bit10-stuck-at-0-100.txt,configs/0228.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+229,faults/memory/bit10-stuck-at-1-100.txt,configs/0229.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+230,faults/memory/bit10-bit-flip-100.txt,configs/0230.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+231,faults/memory/bit10-stuck-at-0-50.txt,configs/0231.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+232,faults/memory/bit10-stuck-at-1-50.txt,configs/0232.txt,"[{""bit"": 10, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+233,faults/memory/bit10-bit-flip-50.txt,configs/0233.txt,"[{""bit"": 10, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+234,faults/memory/bit11-stuck-at-0-100.txt,configs/0234.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""rate"": 1.0, ""type"": ""memory""}]",10
+235,faults/memory/bit11-stuck-at-1-100.txt,configs/0235.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""rate"": 1.0, ""type"": ""memory""}]",10
+236,faults/memory/bit11-bit-flip-100.txt,configs/0236.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""rate"": 1.0, ""type"": ""memory""}]",10
+237,faults/memory/bit11-stuck-at-0-50.txt,configs/0237.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""memory""}]",10
+238,faults/memory/bit11-stuck-at-1-50.txt,configs/0238.txt,"[{""bit"": 11, ""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""memory""}]",10
+239,faults/memory/bit11-bit-flip-50.txt,configs/0239.txt,"[{""bit"": 11, ""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""memory""}]",10
+240,faults/branch-resolution-bit-flip-50.txt,configs/0240.txt,"[{""fault"": ""BIT_FLIP"", ""rate"": 0.5, ""type"": ""branch_resolution""}]",100
+241,faults/branch-resolution-stuck-at-0-50.txt,configs/0241.txt,"[{""fault"": ""STUCK_AT_0"", ""rate"": 0.5, ""type"": ""branch_resolution""}]",100
+242,faults/branch-resolution-stuck-at-1-50.txt,configs/0242.txt,"[{""fault"": ""STUCK_AT_1"", ""rate"": 0.5, ""type"": ""branch_resolution""}]",100
+243,no_fault,,[],10

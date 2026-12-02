@@ -79,6 +79,9 @@ def next_test_lookahead(b, L, cost, G, depth=3):
 #   python VOI_Belief.py [campaign_dir] [--episodes N] [--depth D]
 # ======================================================================
 import argparse
+from pathlib import Path
+from datetime import datetime
+import re
 import time
 
 
@@ -100,15 +103,21 @@ def indistinguishable_groups(L):
     return G
 
 
-def diagnose(true_s, L, cost, G, pick_test, rng, max_tests=20, conf=0.9):
+def diagnose(true_s, L, cost, G, pick_test, rng, max_tests=20, conf=0.9, test_history=None):
     """Run tests until belief in one group >= conf. Returns (correct, n_tests, total_cost)."""
     b = np.ones(L.shape[1]) / L.shape[1]
     n, total = 0, 0.0
     while n < max_tests and (b @ G).max() < conf:
+        started = time.perf_counter()
         t = pick_test(b)
+        if test_history is not None:
+            test_history["runtime"] += time.perf_counter() - started
         if t is None:
             break
         o = rng.choice(L.shape[2], p=L[t, true_s])   # simulate running the test
+        if test_history is not None:
+            test_history["tests"].append(t)
+            test_history["outcomes"].append(o)
         b = update_belief(b, L, t, o)
         n, total = n + 1, total + cost[t]
     return G[true_s, int((b @ G).argmax())] == 1, n, total
@@ -118,11 +127,22 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("campaign", nargs="?", default="likelihood-campaign")
     ap.add_argument("--episodes", type=int, default=100)
+    ap.add_argument("--all", default=False, action="store_true")
     ap.add_argument("--depth", type=int, default=2)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--output", help="new directory for per-policy, per-state NumPy results")
     args = ap.parse_args()
 
     L, cost, tests, states = load(args.campaign)
+    with np.load(f"{args.campaign}/likelihoods.npz", allow_pickle=False) as data:
+        outcome_labels = data["outcome_labels"].tolist()
+    # Preserve non-return outcomes (such as timeouts) alongside numeric return values.
+    return_values = [label.removeprefix("return:") for label in outcome_labels]
+    if args.output:
+        output_dir = Path(args.output)
+    else:
+        output_dir = Path("results") / datetime.now().strftime("voi-run-%m.%d_%H.%M.%S")
+    output_dir.mkdir(parents=True, exist_ok=False)
     G = indistinguishable_groups(L)
     rng = np.random.default_rng(args.seed)
     T, S = L.shape[0], L.shape[1]
@@ -138,13 +158,24 @@ def main():
         "myopic VOI": myopic,
         f"forward search d={args.depth}": lambda b: next_test_lookahead(b, L, cost, G, args.depth),
     }
-    truth = rng.integers(S, size=args.episodes)  # same true faults for every policy
+    truth = np.arange(0, S) if args.all else rng.integers(S, size=args.episodes)  # same true faults for every policy
+    print(f"Performing {len(truth)} state tests")
     for name, pick in policies.items():
         t0 = time.time()
-        r = [diagnose(s, L, cost, G, pick, rng) for s in truth]
+        r = []
+        policy_id = re.sub(r"[^a-zA-Z0-9]+", "_", name).strip("_").lower()
+        for s in truth:
+            history = {"tests": [], "outcomes": [], "runtime": 0.0}
+            result = diagnose(s, L, cost, G, pick, rng, test_history=history)
+            r.append(result)
+            np.savez(output_dir / f"run_{policy_id}_{s}.npz",
+                     test_indices=np.array(history["tests"], dtype=int),
+                     return_values=np.array([return_values[o] for o in history["outcomes"]], dtype=str),
+                     runtime=history["runtime"])
         print(f"{name:22s} accuracy={np.mean([x[0] for x in r]):.3f}  "
               f"avg tests={np.mean([x[1] for x in r]):.2f}  "
               f"avg cost={np.mean([x[2] for x in r]):.2f}s  ({time.time() - t0:.0f}s to run)")
+    print(f"Test histories saved to {output_dir}")
 
 
 if __name__ == "__main__":

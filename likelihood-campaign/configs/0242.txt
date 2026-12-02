@@ -1,4 +1,3 @@
-# Flip page-offset bit 11 independently with probability 0.5 per byte access.
-type = memory
-fault = BIT_FLIP
-bit = 11
+type = branch_resolution
+fault = STUCK_AT_1
+rate = 0.5

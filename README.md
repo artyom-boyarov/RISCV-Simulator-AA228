@@ -101,6 +101,9 @@ The preparation step writes `manifest.json`, `tests.csv`, and `states.csv`, and
 copies the fault configurations into `configs/`. Properties in the CSV come
 from file contents rather than filenames. State indices can change when fault
 files are added or removed; the campaign's mapping is saved in `states.csv`.
+Automatically discovered old `type = branch` predictor configs are skipped;
+explicitly selecting one produces an error. Branch resolution configs use
+`type = branch_resolution` and specify a `fault`.
 
 To run only selected fault files in a new campaign, repeat `--fault`:
 

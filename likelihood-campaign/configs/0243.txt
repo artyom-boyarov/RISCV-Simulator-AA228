@@ -1,4 +1,0 @@
-type = memory
-fault = BIT_FLIP
-bit = 11
-rate = 0.5

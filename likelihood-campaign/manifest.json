@@ -67,6 +67,7 @@
         }
       ],
       "index": 0,
+      "runs": 10,
       "config": "configs/0000.txt"
     },
     {
@@ -81,6 +82,7 @@
         }
       ],
       "index": 1,
+      "runs": 10,
       "config": "configs/0001.txt"
     },
     {
@@ -95,6 +97,7 @@
         }
       ],
       "index": 2,
+      "runs": 10,
       "config": "configs/0002.txt"
     },
     {
@@ -109,6 +112,7 @@
         }
       ],
       "index": 3,
+      "runs": 10,
       "config": "configs/0003.txt"
     },
     {
@@ -123,6 +127,7 @@
         }
       ],
       "index": 4,
+      "runs": 10,
       "config": "configs/0004.txt"
     },
     {
@@ -137,6 +142,7 @@
         }
       ],
       "index": 5,
+      "runs": 10,
       "config": "configs/0005.txt"
     },
     {
@@ -151,6 +157,7 @@
         }
       ],
       "index": 6,
+      "runs": 10,
       "config": "configs/0006.txt"
     },
     {
@@ -165,6 +172,7 @@
         }
       ],
       "index": 7,
+      "runs": 10,
       "config": "configs/0007.txt"
     },
     {
@@ -179,6 +187,7 @@
         }
       ],
       "index": 8,
+      "runs": 10,
       "config": "configs/0008.txt"
     },
     {
@@ -193,6 +202,7 @@
         }
       ],
       "index": 9,
+      "runs": 10,
       "config": "configs/0009.txt"
     },
     {
@@ -207,6 +217,7 @@
         }
       ],
       "index": 10,
+      "runs": 10,
       "config": "configs/0010.txt"
     },
     {
@@ -221,6 +232,7 @@
         }
       ],
       "index": 11,
+      "runs": 10,
       "config": "configs/0011.txt"
     },
     {
@@ -235,6 +247,7 @@
         }
       ],
       "index": 12,
+      "runs": 10,
       "config": "configs/0012.txt"
     },
     {
@@ -249,6 +262,7 @@
         }
       ],
       "index": 13,
+      "runs": 10,
       "config": "configs/0013.txt"
     },
     {
@@ -263,6 +277,7 @@
         }
       ],
       "index": 14,
+      "runs": 10,
       "config": "configs/0014.txt"
     },
     {
@@ -277,6 +292,7 @@
         }
       ],
       "index": 15,
+      "runs": 10,
       "config": "configs/0015.txt"
     },
     {
@@ -291,6 +307,7 @@
         }
       ],
       "index": 16,
+      "runs": 10,
       "config": "configs/0016.txt"
     },
     {
@@ -305,6 +322,7 @@
         }
       ],
       "index": 17,
+      "runs": 10,
       "config": "configs/0017.txt"
     },
     {
@@ -319,6 +337,7 @@
         }
       ],
       "index": 18,
+      "runs": 10,
       "config": "configs/0018.txt"
     },
     {
@@ -333,6 +352,7 @@
         }
       ],
       "index": 19,
+      "runs": 10,
       "config": "configs/0019.txt"
     },
     {
@@ -347,6 +367,7 @@
         }
       ],
       "index": 20,
+      "runs": 10,
       "config": "configs/0020.txt"
     },
     {
@@ -361,6 +382,7 @@
         }
       ],
       "index": 21,
+      "runs": 10,
       "config": "configs/0021.txt"
     },
     {
@@ -375,6 +397,7 @@
         }
       ],
       "index": 22,
+      "runs": 10,
       "config": "configs/0022.txt"
     },
     {
@@ -389,6 +412,7 @@
         }
       ],
       "index": 23,
+      "runs": 10,
       "config": "configs/0023.txt"
     },
     {
@@ -403,6 +427,7 @@
         }
       ],
       "index": 24,
+      "runs": 10,
       "config": "configs/0024.txt"
     },
     {
@@ -417,6 +442,7 @@
         }
       ],
       "index": 25,
+      "runs": 10,
       "config": "configs/0025.txt"
     },
     {
@@ -431,6 +457,7 @@
         }
       ],
       "index": 26,
+      "runs": 10,
       "config": "configs/0026.txt"
     },
     {
@@ -445,6 +472,7 @@
         }
       ],
       "index": 27,
+      "runs": 10,
       "config": "configs/0027.txt"
     },
     {
@@ -459,6 +487,7 @@
         }
       ],
       "index": 28,
+      "runs": 10,
       "config": "configs/0028.txt"
     },
     {
@@ -473,6 +502,7 @@
         }
       ],
       "index": 29,
+      "runs": 10,
       "config": "configs/0029.txt"
     },
     {
@@ -487,6 +517,7 @@
         }
       ],
       "index": 30,
+      "runs": 10,
       "config": "configs/0030.txt"
     },
     {
@@ -501,6 +532,7 @@
         }
       ],
       "index": 31,
+      "runs": 10,
       "config": "configs/0031.txt"
     },
     {
@@ -515,6 +547,7 @@
         }
       ],
       "index": 32,
+      "runs": 10,
       "config": "configs/0032.txt"
     },
     {
@@ -529,6 +562,7 @@
         }
       ],
       "index": 33,
+      "runs": 10,
       "config": "configs/0033.txt"
     },
     {
@@ -543,6 +577,7 @@
         }
       ],
       "index": 34,
+      "runs": 10,
       "config": "configs/0034.txt"
     },
     {
@@ -557,6 +592,7 @@
         }
       ],
       "index": 35,
+      "runs": 10,
       "config": "configs/0035.txt"
     },
     {
@@ -571,6 +607,7 @@
         }
       ],
       "index": 36,
+      "runs": 10,
       "config": "configs/0036.txt"
     },
     {
@@ -585,6 +622,7 @@
         }
       ],
       "index": 37,
+      "runs": 10,
       "config": "configs/0037.txt"
     },
     {
@@ -599,6 +637,7 @@
         }
       ],
       "index": 38,
+      "runs": 10,
       "config": "configs/0038.txt"
     },
     {
@@ -613,6 +652,7 @@
         }
       ],
       "index": 39,
+      "runs": 10,
       "config": "configs/0039.txt"
     },
     {
@@ -627,6 +667,7 @@
         }
       ],
       "index": 40,
+      "runs": 10,
       "config": "configs/0040.txt"
     },
     {
@@ -641,6 +682,7 @@
         }
       ],
       "index": 41,
+      "runs": 10,
       "config": "configs/0041.txt"
     },
     {
@@ -655,6 +697,7 @@
         }
       ],
       "index": 42,
+      "runs": 10,
       "config": "configs/0042.txt"
     },
     {
@@ -669,6 +712,7 @@
         }
       ],
       "index": 43,
+      "runs": 10,
       "config": "configs/0043.txt"
     },
     {
@@ -683,6 +727,7 @@
         }
       ],
       "index": 44,
+      "runs": 10,
       "config": "configs/0044.txt"
     },
     {
@@ -697,6 +742,7 @@
         }
       ],
       "index": 45,
+      "runs": 10,
       "config": "configs/0045.txt"
     },
     {
@@ -711,6 +757,7 @@
         }
       ],
       "index": 46,
+      "runs": 10,
       "config": "configs/0046.txt"
     },
     {
@@ -725,6 +772,7 @@
         }
       ],
       "index": 47,
+      "runs": 10,
       "config": "configs/0047.txt"
     },
     {
@@ -739,6 +787,7 @@
         }
       ],
       "index": 48,
+      "runs": 10,
       "config": "configs/0048.txt"
     },
     {
@@ -753,6 +802,7 @@
         }
       ],
       "index": 49,
+      "runs": 10,
       "config": "configs/0049.txt"
     },
     {
@@ -767,6 +817,7 @@
         }
       ],
       "index": 50,
+      "runs": 10,
       "config": "configs/0050.txt"
     },
     {
@@ -781,6 +832,7 @@
         }
       ],
       "index": 51,
+      "runs": 10,
       "config": "configs/0051.txt"
     },
     {
@@ -795,6 +847,7 @@
         }
       ],
       "index": 52,
+      "runs": 10,
       "config": "configs/0052.txt"
     },
     {
@@ -809,6 +862,7 @@
         }
       ],
       "index": 53,
+      "runs": 10,
       "config": "configs/0053.txt"
     },
     {
@@ -823,6 +877,7 @@
         }
       ],
       "index": 54,
+      "runs": 10,
       "config": "configs/0054.txt"
     },
     {
@@ -837,6 +892,7 @@
         }
       ],
       "index": 55,
+      "runs": 10,
       "config": "configs/0055.txt"
     },
     {
@@ -851,6 +907,7 @@
         }
       ],
       "index": 56,
+      "runs": 10,
       "config": "configs/0056.txt"
     },
     {
@@ -865,6 +922,7 @@
         }
       ],
       "index": 57,
+      "runs": 10,
       "config": "configs/0057.txt"
     },
     {
@@ -879,6 +937,7 @@
         }
       ],
       "index": 58,
+      "runs": 10,
       "config": "configs/0058.txt"
     },
     {
@@ -893,6 +952,7 @@
         }
       ],
       "index": 59,
+      "runs": 10,
       "config": "configs/0059.txt"
     },
     {
@@ -907,6 +967,7 @@
         }
       ],
       "index": 60,
+      "runs": 10,
       "config": "configs/0060.txt"
     },
     {
@@ -921,6 +982,7 @@
         }
       ],
       "index": 61,
+      "runs": 10,
       "config": "configs/0061.txt"
     },
     {
@@ -935,6 +997,7 @@
         }
       ],
       "index": 62,
+      "runs": 10,
       "config": "configs/0062.txt"
     },
     {
@@ -949,6 +1012,7 @@
         }
       ],
       "index": 63,
+      "runs": 10,
       "config": "configs/0063.txt"
     },
     {
@@ -963,6 +1027,7 @@
         }
       ],
       "index": 64,
+      "runs": 10,
       "config": "configs/0064.txt"
     },
     {
@@ -977,6 +1042,7 @@
         }
       ],
       "index": 65,
+      "runs": 10,
       "config": "configs/0065.txt"
     },
     {
@@ -991,6 +1057,7 @@
         }
       ],
       "index": 66,
+      "runs": 10,
       "config": "configs/0066.txt"
     },
     {
@@ -1005,6 +1072,7 @@
         }
       ],
       "index": 67,
+      "runs": 10,
       "config": "configs/0067.txt"
     },
     {
@@ -1019,6 +1087,7 @@
         }
       ],
       "index": 68,
+      "runs": 10,
       "config": "configs/0068.txt"
     },
     {
@@ -1033,6 +1102,7 @@
         }
       ],
       "index": 69,
+      "runs": 10,
       "config": "configs/0069.txt"
     },
     {
@@ -1047,6 +1117,7 @@
         }
       ],
       "index": 70,
+      "runs": 10,
       "config": "configs/0070.txt"
     },
     {
@@ -1061,6 +1132,7 @@
         }
       ],
       "index": 71,
+      "runs": 10,
       "config": "configs/0071.txt"
     },
     {
@@ -1075,6 +1147,7 @@
         }
       ],
       "index": 72,
+      "runs": 10,
       "config": "configs/0072.txt"
     },
     {
@@ -1089,6 +1162,7 @@
         }
       ],
       "index": 73,
+      "runs": 10,
       "config": "configs/0073.txt"
     },
     {
@@ -1103,6 +1177,7 @@
         }
       ],
       "index": 74,
+      "runs": 10,
       "config": "configs/0074.txt"
     },
     {
@@ -1117,6 +1192,7 @@
         }
       ],
       "index": 75,
+      "runs": 10,
       "config": "configs/0075.txt"
     },
     {
@@ -1131,6 +1207,7 @@
         }
       ],
       "index": 76,
+      "runs": 10,
       "config": "configs/0076.txt"
     },
     {
@@ -1145,6 +1222,7 @@
         }
       ],
       "index": 77,
+      "runs": 10,
       "config": "configs/0077.txt"
     },
     {
@@ -1159,6 +1237,7 @@
         }
       ],
       "index": 78,
+      "runs": 10,
       "config": "configs/0078.txt"
     },
     {
@@ -1173,6 +1252,7 @@
         }
       ],
       "index": 79,
+      "runs": 10,
       "config": "configs/0079.txt"
     },
     {
@@ -1187,6 +1267,7 @@
         }
       ],
       "index": 80,
+      "runs": 10,
       "config": "configs/0080.txt"
     },
     {
@@ -1201,6 +1282,7 @@
         }
       ],
       "index": 81,
+      "runs": 10,
       "config": "configs/0081.txt"
     },
     {
@@ -1215,6 +1297,7 @@
         }
       ],
       "index": 82,
+      "runs": 10,
       "config": "configs/0082.txt"
     },
     {
@@ -1229,6 +1312,7 @@
         }
       ],
       "index": 83,
+      "runs": 10,
       "config": "configs/0083.txt"
     },
     {
@@ -1243,6 +1327,7 @@
         }
       ],
       "index": 84,
+      "runs": 10,
       "config": "configs/0084.txt"
     },
     {
@@ -1257,6 +1342,7 @@
         }
       ],
       "index": 85,
+      "runs": 10,
       "config": "configs/0085.txt"
     },
     {
@@ -1271,6 +1357,7 @@
         }
       ],
       "index": 86,
+      "runs": 10,
       "config": "configs/0086.txt"
     },
     {
@@ -1285,6 +1372,7 @@
         }
       ],
       "index": 87,
+      "runs": 10,
       "config": "configs/0087.txt"
     },
     {
@@ -1299,6 +1387,7 @@
         }
       ],
       "index": 88,
+      "runs": 10,
       "config": "configs/0088.txt"
     },
     {
@@ -1313,6 +1402,7 @@
         }
       ],
       "index": 89,
+      "runs": 10,
       "config": "configs/0089.txt"
     },
     {
@@ -1327,6 +1417,7 @@
         }
       ],
       "index": 90,
+      "runs": 10,
       "config": "configs/0090.txt"
     },
     {
@@ -1341,6 +1432,7 @@
         }
       ],
       "index": 91,
+      "runs": 10,
       "config": "configs/0091.txt"
     },
     {
@@ -1355,6 +1447,7 @@
         }
       ],
       "index": 92,
+      "runs": 10,
       "config": "configs/0092.txt"
     },
     {
@@ -1369,6 +1462,7 @@
         }
       ],
       "index": 93,
+      "runs": 10,
       "config": "configs/0093.txt"
     },
     {
@@ -1383,6 +1477,7 @@
         }
       ],
       "index": 94,
+      "runs": 10,
       "config": "configs/0094.txt"
     },
     {
@@ -1397,6 +1492,7 @@
         }
       ],
       "index": 95,
+      "runs": 10,
       "config": "configs/0095.txt"
     },
     {
@@ -1411,6 +1507,7 @@
         }
       ],
       "index": 96,
+      "runs": 10,
       "config": "configs/0096.txt"
     },
     {
@@ -1425,6 +1522,7 @@
         }
       ],
       "index": 97,
+      "runs": 10,
       "config": "configs/0097.txt"
     },
     {
@@ -1439,6 +1537,7 @@
         }
       ],
       "index": 98,
+      "runs": 10,
       "config": "configs/0098.txt"
     },
     {
@@ -1453,6 +1552,7 @@
         }
       ],
       "index": 99,
+      "runs": 10,
       "config": "configs/0099.txt"
     },
     {
@@ -1467,6 +1567,7 @@
         }
       ],
       "index": 100,
+      "runs": 10,
       "config": "configs/0100.txt"
     },
     {
@@ -1481,6 +1582,7 @@
         }
       ],
       "index": 101,
+      "runs": 10,
       "config": "configs/0101.txt"
     },
     {
@@ -1495,6 +1597,7 @@
         }
       ],
       "index": 102,
+      "runs": 10,
       "config": "configs/0102.txt"
     },
     {
@@ -1509,6 +1612,7 @@
         }
       ],
       "index": 103,
+      "runs": 10,
       "config": "configs/0103.txt"
     },
     {
@@ -1523,6 +1627,7 @@
         }
       ],
       "index": 104,
+      "runs": 10,
       "config": "configs/0104.txt"
     },
     {
@@ -1537,6 +1642,7 @@
         }
       ],
       "index": 105,
+      "runs": 10,
       "config": "configs/0105.txt"
     },
     {
@@ -1551,6 +1657,7 @@
         }
       ],
       "index": 106,
+      "runs": 10,
       "config": "configs/0106.txt"
     },
     {
@@ -1565,6 +1672,7 @@
         }
       ],
       "index": 107,
+      "runs": 10,
       "config": "configs/0107.txt"
     },
     {
@@ -1579,6 +1687,7 @@
         }
       ],
       "index": 108,
+      "runs": 10,
       "config": "configs/0108.txt"
     },
     {
@@ -1593,6 +1702,7 @@
         }
       ],
       "index": 109,
+      "runs": 10,
       "config": "configs/0109.txt"
     },
     {
@@ -1607,6 +1717,7 @@
         }
       ],
       "index": 110,
+      "runs": 10,
       "config": "configs/0110.txt"
     },
     {
@@ -1621,6 +1732,7 @@
         }
       ],
       "index": 111,
+      "runs": 10,
       "config": "configs/0111.txt"
     },
     {
@@ -1635,6 +1747,7 @@
         }
       ],
       "index": 112,
+      "runs": 10,
       "config": "configs/0112.txt"
     },
     {
@@ -1649,6 +1762,7 @@
         }
       ],
       "index": 113,
+      "runs": 10,
       "config": "configs/0113.txt"
     },
     {
@@ -1663,6 +1777,7 @@
         }
       ],
       "index": 114,
+      "runs": 10,
       "config": "configs/0114.txt"
     },
     {
@@ -1677,6 +1792,7 @@
         }
       ],
       "index": 115,
+      "runs": 10,
       "config": "configs/0115.txt"
     },
     {
@@ -1691,6 +1807,7 @@
         }
       ],
       "index": 116,
+      "runs": 10,
       "config": "configs/0116.txt"
     },
     {
@@ -1705,6 +1822,7 @@
         }
       ],
       "index": 117,
+      "runs": 10,
       "config": "configs/0117.txt"
     },
     {
@@ -1719,6 +1837,7 @@
         }
       ],
       "index": 118,
+      "runs": 10,
       "config": "configs/0118.txt"
     },
     {
@@ -1733,6 +1852,7 @@
         }
       ],
       "index": 119,
+      "runs": 10,
       "config": "configs/0119.txt"
     },
     {
@@ -1747,6 +1867,7 @@
         }
       ],
       "index": 120,
+      "runs": 10,
       "config": "configs/0120.txt"
     },
     {
@@ -1761,6 +1882,7 @@
         }
       ],
       "index": 121,
+      "runs": 10,
       "config": "configs/0121.txt"
     },
     {
@@ -1775,6 +1897,7 @@
         }
       ],
       "index": 122,
+      "runs": 10,
       "config": "configs/0122.txt"
     },
     {
@@ -1789,6 +1912,7 @@
         }
       ],
       "index": 123,
+      "runs": 10,
       "config": "configs/0123.txt"
     },
     {
@@ -1803,6 +1927,7 @@
         }
       ],
       "index": 124,
+      "runs": 10,
       "config": "configs/0124.txt"
     },
     {
@@ -1817,6 +1942,7 @@
         }
       ],
       "index": 125,
+      "runs": 10,
       "config": "configs/0125.txt"
     },
     {
@@ -1831,6 +1957,7 @@
         }
       ],
       "index": 126,
+      "runs": 10,
       "config": "configs/0126.txt"
     },
     {
@@ -1845,6 +1972,7 @@
         }
       ],
       "index": 127,
+      "runs": 10,
       "config": "configs/0127.txt"
     },
     {
@@ -1859,6 +1987,7 @@
         }
       ],
       "index": 128,
+      "runs": 10,
       "config": "configs/0128.txt"
     },
     {
@@ -1873,6 +2002,7 @@
         }
       ],
       "index": 129,
+      "runs": 10,
       "config": "configs/0129.txt"
     },
     {
@@ -1887,6 +2017,7 @@
         }
       ],
       "index": 130,
+      "runs": 10,
       "config": "configs/0130.txt"
     },
     {
@@ -1901,6 +2032,7 @@
         }
       ],
       "index": 131,
+      "runs": 10,
       "config": "configs/0131.txt"
     },
     {
@@ -1915,6 +2047,7 @@
         }
       ],
       "index": 132,
+      "runs": 10,
       "config": "configs/0132.txt"
     },
     {
@@ -1929,6 +2062,7 @@
         }
       ],
       "index": 133,
+      "runs": 10,
       "config": "configs/0133.txt"
     },
     {
@@ -1943,6 +2077,7 @@
         }
       ],
       "index": 134,
+      "runs": 10,
       "config": "configs/0134.txt"
     },
     {
@@ -1957,6 +2092,7 @@
         }
       ],
       "index": 135,
+      "runs": 10,
       "config": "configs/0135.txt"
     },
     {
@@ -1971,6 +2107,7 @@
         }
       ],
       "index": 136,
+      "runs": 10,
       "config": "configs/0136.txt"
     },
     {
@@ -1985,6 +2122,7 @@
         }
       ],
       "index": 137,
+      "runs": 10,
       "config": "configs/0137.txt"
     },
     {
@@ -1999,6 +2137,7 @@
         }
       ],
       "index": 138,
+      "runs": 10,
       "config": "configs/0138.txt"
     },
     {
@@ -2013,6 +2152,7 @@
         }
       ],
       "index": 139,
+      "runs": 10,
       "config": "configs/0139.txt"
     },
     {
@@ -2027,6 +2167,7 @@
         }
       ],
       "index": 140,
+      "runs": 10,
       "config": "configs/0140.txt"
     },
     {
@@ -2041,6 +2182,7 @@
         }
       ],
       "index": 141,
+      "runs": 10,
       "config": "configs/0141.txt"
     },
     {
@@ -2055,6 +2197,7 @@
         }
       ],
       "index": 142,
+      "runs": 10,
       "config": "configs/0142.txt"
     },
     {
@@ -2069,6 +2212,7 @@
         }
       ],
       "index": 143,
+      "runs": 10,
       "config": "configs/0143.txt"
     },
     {
@@ -2083,6 +2227,7 @@
         }
       ],
       "index": 144,
+      "runs": 10,
       "config": "configs/0144.txt"
     },
     {
@@ -2097,6 +2242,7 @@
         }
       ],
       "index": 145,
+      "runs": 10,
       "config": "configs/0145.txt"
     },
     {
@@ -2111,6 +2257,7 @@
         }
       ],
       "index": 146,
+      "runs": 10,
       "config": "configs/0146.txt"
     },
     {
@@ -2125,6 +2272,7 @@
         }
       ],
       "index": 147,
+      "runs": 10,
       "config": "configs/0147.txt"
     },
     {
@@ -2139,6 +2287,7 @@
         }
       ],
       "index": 148,
+      "runs": 10,
       "config": "configs/0148.txt"
     },
     {
@@ -2153,6 +2302,7 @@
         }
       ],
       "index": 149,
+      "runs": 10,
       "config": "configs/0149.txt"
     },
     {
@@ -2167,6 +2317,7 @@
         }
       ],
       "index": 150,
+      "runs": 10,
       "config": "configs/0150.txt"
     },
     {
@@ -2181,6 +2332,7 @@
         }
       ],
       "index": 151,
+      "runs": 10,
       "config": "configs/0151.txt"
     },
     {
@@ -2195,6 +2347,7 @@
         }
       ],
       "index": 152,
+      "runs": 10,
       "config": "configs/0152.txt"
     },
     {
@@ -2209,6 +2362,7 @@
         }
       ],
       "index": 153,
+      "runs": 10,
       "config": "configs/0153.txt"
     },
     {
@@ -2223,6 +2377,7 @@
         }
       ],
       "index": 154,
+      "runs": 10,
       "config": "configs/0154.txt"
     },
     {
@@ -2237,6 +2392,7 @@
         }
       ],
       "index": 155,
+      "runs": 10,
       "config": "configs/0155.txt"
     },
     {
@@ -2251,6 +2407,7 @@
         }
       ],
       "index": 156,
+      "runs": 10,
       "config": "configs/0156.txt"
     },
     {
@@ -2265,6 +2422,7 @@
         }
       ],
       "index": 157,
+      "runs": 10,
       "config": "configs/0157.txt"
     },
     {
@@ -2279,6 +2437,7 @@
         }
       ],
       "index": 158,
+      "runs": 10,
       "config": "configs/0158.txt"
     },
     {
@@ -2293,6 +2452,7 @@
         }
       ],
       "index": 159,
+      "runs": 10,
       "config": "configs/0159.txt"
     },
     {
@@ -2307,6 +2467,7 @@
         }
       ],
       "index": 160,
+      "runs": 10,
       "config": "configs/0160.txt"
     },
     {
@@ -2321,6 +2482,7 @@
         }
       ],
       "index": 161,
+      "runs": 10,
       "config": "configs/0161.txt"
     },
     {
@@ -2335,6 +2497,7 @@
         }
       ],
       "index": 162,
+      "runs": 10,
       "config": "configs/0162.txt"
     },
     {
@@ -2349,6 +2512,7 @@
         }
       ],
       "index": 163,
+      "runs": 10,
       "config": "configs/0163.txt"
     },
     {
@@ -2363,6 +2527,7 @@
         }
       ],
       "index": 164,
+      "runs": 10,
       "config": "configs/0164.txt"
     },
     {
@@ -2377,6 +2542,7 @@
         }
       ],
       "index": 165,
+      "runs": 10,
       "config": "configs/0165.txt"
     },
     {
@@ -2391,6 +2557,7 @@
         }
       ],
       "index": 166,
+      "runs": 10,
       "config": "configs/0166.txt"
     },
     {
@@ -2405,6 +2572,7 @@
         }
       ],
       "index": 167,
+      "runs": 10,
       "config": "configs/0167.txt"
     },
     {
@@ -2418,6 +2586,7 @@
         }
       ],
       "index": 168,
+      "runs": 10,
       "config": "configs/0168.txt"
     },
     {
@@ -2431,6 +2600,7 @@
         }
       ],
       "index": 169,
+      "runs": 10,
       "config": "configs/0169.txt"
     },
     {
@@ -2444,6 +2614,7 @@
         }
       ],
       "index": 170,
+      "runs": 10,
       "config": "configs/0170.txt"
     },
     {
@@ -2457,6 +2628,7 @@
         }
       ],
       "index": 171,
+      "runs": 10,
       "config": "configs/0171.txt"
     },
     {
@@ -2470,6 +2642,7 @@
         }
       ],
       "index": 172,
+      "runs": 10,
       "config": "configs/0172.txt"
     },
     {
@@ -2483,6 +2656,7 @@
         }
       ],
       "index": 173,
+      "runs": 10,
       "config": "configs/0173.txt"
     },
     {
@@ -2496,6 +2670,7 @@
         }
       ],
       "index": 174,
+      "runs": 10,
       "config": "configs/0174.txt"
     },
     {
@@ -2509,6 +2684,7 @@
         }
       ],
       "index": 175,
+      "runs": 10,
       "config": "configs/0175.txt"
     },
     {
@@ -2522,6 +2698,7 @@
         }
       ],
       "index": 176,
+      "runs": 10,
       "config": "configs/0176.txt"
     },
     {
@@ -2535,6 +2712,7 @@
         }
       ],
       "index": 177,
+      "runs": 10,
       "config": "configs/0177.txt"
     },
     {
@@ -2548,6 +2726,7 @@
         }
       ],
       "index": 178,
+      "runs": 10,
       "config": "configs/0178.txt"
     },
     {
@@ -2561,6 +2740,7 @@
         }
       ],
       "index": 179,
+      "runs": 10,
       "config": "configs/0179.txt"
     },
     {
@@ -2574,6 +2754,7 @@
         }
       ],
       "index": 180,
+      "runs": 10,
       "config": "configs/0180.txt"
     },
     {
@@ -2587,6 +2768,7 @@
         }
       ],
       "index": 181,
+      "runs": 10,
       "config": "configs/0181.txt"
     },
     {
@@ -2600,6 +2782,7 @@
         }
       ],
       "index": 182,
+      "runs": 10,
       "config": "configs/0182.txt"
     },
     {
@@ -2613,6 +2796,7 @@
         }
       ],
       "index": 183,
+      "runs": 10,
       "config": "configs/0183.txt"
     },
     {
@@ -2626,6 +2810,7 @@
         }
       ],
       "index": 184,
+      "runs": 10,
       "config": "configs/0184.txt"
     },
     {
@@ -2639,6 +2824,7 @@
         }
       ],
       "index": 185,
+      "runs": 10,
       "config": "configs/0185.txt"
     },
     {
@@ -2652,20 +2838,8 @@
         }
       ],
       "index": 186,
+      "runs": 10,
       "config": "configs/0186.txt"
-    },
-    {
-      "name": "faults/memory-bit10-stuck-at-1.txt",
-      "properties": [
-        {
-          "type": "memory",
-          "fault": "STUCK_AT_1",
-          "bit": 3,
-          "rate": 1.0
-        }
-      ],
-      "index": 187,
-      "config": "configs/0187.txt"
     },
     {
       "name": "faults/memory/bit03-stuck-at-1-100.txt",
@@ -2677,8 +2851,9 @@
           "rate": 1.0
         }
       ],
-      "index": 188,
-      "config": "configs/0188.txt"
+      "index": 187,
+      "runs": 10,
+      "config": "configs/0187.txt"
     },
     {
       "name": "faults/memory/bit03-bit-flip-100.txt",
@@ -2690,8 +2865,9 @@
           "rate": 1.0
         }
       ],
-      "index": 189,
-      "config": "configs/0189.txt"
+      "index": 188,
+      "runs": 10,
+      "config": "configs/0188.txt"
     },
     {
       "name": "faults/memory/bit03-stuck-at-0-50.txt",
@@ -2703,8 +2879,9 @@
           "rate": 0.5
         }
       ],
-      "index": 190,
-      "config": "configs/0190.txt"
+      "index": 189,
+      "runs": 10,
+      "config": "configs/0189.txt"
     },
     {
       "name": "faults/memory/bit03-stuck-at-1-50.txt",
@@ -2716,8 +2893,9 @@
           "rate": 0.5
         }
       ],
-      "index": 191,
-      "config": "configs/0191.txt"
+      "index": 190,
+      "runs": 10,
+      "config": "configs/0190.txt"
     },
     {
       "name": "faults/memory/bit03-bit-flip-50.txt",
@@ -2729,8 +2907,9 @@
           "rate": 0.5
         }
       ],
-      "index": 192,
-      "config": "configs/0192.txt"
+      "index": 191,
+      "runs": 10,
+      "config": "configs/0191.txt"
     },
     {
       "name": "faults/memory/bit04-stuck-at-0-100.txt",
@@ -2742,8 +2921,9 @@
           "rate": 1.0
         }
       ],
-      "index": 193,
-      "config": "configs/0193.txt"
+      "index": 192,
+      "runs": 10,
+      "config": "configs/0192.txt"
     },
     {
       "name": "faults/memory/bit04-stuck-at-1-100.txt",
@@ -2755,8 +2935,9 @@
           "rate": 1.0
         }
       ],
-      "index": 194,
-      "config": "configs/0194.txt"
+      "index": 193,
+      "runs": 10,
+      "config": "configs/0193.txt"
     },
     {
       "name": "faults/memory/bit04-bit-flip-100.txt",
@@ -2768,8 +2949,9 @@
           "rate": 1.0
         }
       ],
-      "index": 195,
-      "config": "configs/0195.txt"
+      "index": 194,
+      "runs": 10,
+      "config": "configs/0194.txt"
     },
     {
       "name": "faults/memory/bit04-stuck-at-0-50.txt",
@@ -2781,8 +2963,9 @@
           "rate": 0.5
         }
       ],
-      "index": 196,
-      "config": "configs/0196.txt"
+      "index": 195,
+      "runs": 10,
+      "config": "configs/0195.txt"
     },
     {
       "name": "faults/memory/bit04-stuck-at-1-50.txt",
@@ -2794,8 +2977,9 @@
           "rate": 0.5
         }
       ],
-      "index": 197,
-      "config": "configs/0197.txt"
+      "index": 196,
+      "runs": 10,
+      "config": "configs/0196.txt"
     },
     {
       "name": "faults/memory/bit04-bit-flip-50.txt",
@@ -2807,8 +2991,9 @@
           "rate": 0.5
         }
       ],
-      "index": 198,
-      "config": "configs/0198.txt"
+      "index": 197,
+      "runs": 10,
+      "config": "configs/0197.txt"
     },
     {
       "name": "faults/memory/bit05-stuck-at-0-100.txt",
@@ -2820,8 +3005,9 @@
           "rate": 1.0
         }
       ],
-      "index": 199,
-      "config": "configs/0199.txt"
+      "index": 198,
+      "runs": 10,
+      "config": "configs/0198.txt"
     },
     {
       "name": "faults/memory/bit05-stuck-at-1-100.txt",
@@ -2833,8 +3019,9 @@
           "rate": 1.0
         }
       ],
-      "index": 200,
-      "config": "configs/0200.txt"
+      "index": 199,
+      "runs": 10,
+      "config": "configs/0199.txt"
     },
     {
       "name": "faults/memory/bit05-bit-flip-100.txt",
@@ -2846,8 +3033,9 @@
           "rate": 1.0
         }
       ],
-      "index": 201,
-      "config": "configs/0201.txt"
+      "index": 200,
+      "runs": 10,
+      "config": "configs/0200.txt"
     },
     {
       "name": "faults/memory/bit05-stuck-at-0-50.txt",
@@ -2859,8 +3047,9 @@
           "rate": 0.5
         }
       ],
-      "index": 202,
-      "config": "configs/0202.txt"
+      "index": 201,
+      "runs": 10,
+      "config": "configs/0201.txt"
     },
     {
       "name": "faults/memory/bit05-stuck-at-1-50.txt",
@@ -2872,8 +3061,9 @@
           "rate": 0.5
         }
       ],
-      "index": 203,
-      "config": "configs/0203.txt"
+      "index": 202,
+      "runs": 10,
+      "config": "configs/0202.txt"
     },
     {
       "name": "faults/memory/bit05-bit-flip-50.txt",
@@ -2885,8 +3075,9 @@
           "rate": 0.5
         }
       ],
-      "index": 204,
-      "config": "configs/0204.txt"
+      "index": 203,
+      "runs": 10,
+      "config": "configs/0203.txt"
     },
     {
       "name": "faults/memory/bit06-stuck-at-0-100.txt",
@@ -2898,8 +3089,9 @@
           "rate": 1.0
         }
       ],
-      "index": 205,
-      "config": "configs/0205.txt"
+      "index": 204,
+      "runs": 10,
+      "config": "configs/0204.txt"
     },
     {
       "name": "faults/memory/bit06-stuck-at-1-100.txt",
@@ -2911,8 +3103,9 @@
           "rate": 1.0
         }
       ],
-      "index": 206,
-      "config": "configs/0206.txt"
+      "index": 205,
+      "runs": 10,
+      "config": "configs/0205.txt"
     },
     {
       "name": "faults/memory/bit06-bit-flip-100.txt",
@@ -2924,8 +3117,9 @@
           "rate": 1.0
         }
       ],
-      "index": 207,
-      "config": "configs/0207.txt"
+      "index": 206,
+      "runs": 10,
+      "config": "configs/0206.txt"
     },
     {
       "name": "faults/memory/bit06-stuck-at-0-50.txt",
@@ -2937,8 +3131,9 @@
           "rate": 0.5
         }
       ],
-      "index": 208,
-      "config": "configs/0208.txt"
+      "index": 207,
+      "runs": 10,
+      "config": "configs/0207.txt"
     },
     {
       "name": "faults/memory/bit06-stuck-at-1-50.txt",
@@ -2950,8 +3145,9 @@
           "rate": 0.5
         }
       ],
-      "index": 209,
-      "config": "configs/0209.txt"
+      "index": 208,
+      "runs": 10,
+      "config": "configs/0208.txt"
     },
     {
       "name": "faults/memory/bit06-bit-flip-50.txt",
@@ -2963,8 +3159,9 @@
           "rate": 0.5
         }
       ],
-      "index": 210,
-      "config": "configs/0210.txt"
+      "index": 209,
+      "runs": 10,
+      "config": "configs/0209.txt"
     },
     {
       "name": "faults/memory/bit07-stuck-at-0-100.txt",
@@ -2976,8 +3173,9 @@
           "rate": 1.0
         }
       ],
-      "index": 211,
-      "config": "configs/0211.txt"
+      "index": 210,
+      "runs": 10,
+      "config": "configs/0210.txt"
     },
     {
       "name": "faults/memory/bit07-stuck-at-1-100.txt",
@@ -2989,8 +3187,9 @@
           "rate": 1.0
         }
       ],
-      "index": 212,
-      "config": "configs/0212.txt"
+      "index": 211,
+      "runs": 10,
+      "config": "configs/0211.txt"
     },
     {
       "name": "faults/memory/bit07-bit-flip-100.txt",
@@ -3002,8 +3201,9 @@
           "rate": 1.0
         }
       ],
-      "index": 213,
-      "config": "configs/0213.txt"
+      "index": 212,
+      "runs": 10,
+      "config": "configs/0212.txt"
     },
     {
       "name": "faults/memory/bit07-stuck-at-0-50.txt",
@@ -3015,8 +3215,9 @@
           "rate": 0.5
         }
       ],
-      "index": 214,
-      "config": "configs/0214.txt"
+      "index": 213,
+      "runs": 10,
+      "config": "configs/0213.txt"
     },
     {
       "name": "faults/memory/bit07-stuck-at-1-50.txt",
@@ -3028,8 +3229,9 @@
           "rate": 0.5
         }
       ],
-      "index": 215,
-      "config": "configs/0215.txt"
+      "index": 214,
+      "runs": 10,
+      "config": "configs/0214.txt"
     },
     {
       "name": "faults/memory/bit07-bit-flip-50.txt",
@@ -3041,8 +3243,9 @@
           "rate": 0.5
         }
       ],
-      "index": 216,
-      "config": "configs/0216.txt"
+      "index": 215,
+      "runs": 10,
+      "config": "configs/0215.txt"
     },
     {
       "name": "faults/memory/bit08-stuck-at-0-100.txt",
@@ -3054,8 +3257,9 @@
           "rate": 1.0
         }
       ],
-      "index": 217,
-      "config": "configs/0217.txt"
+      "index": 216,
+      "runs": 10,
+      "config": "configs/0216.txt"
     },
     {
       "name": "faults/memory/bit08-stuck-at-1-100.txt",
@@ -3067,8 +3271,9 @@
           "rate": 1.0
         }
       ],
-      "index": 218,
-      "config": "configs/0218.txt"
+      "index": 217,
+      "runs": 10,
+      "config": "configs/0217.txt"
     },
     {
       "name": "faults/memory/bit08-bit-flip-100.txt",
@@ -3080,8 +3285,9 @@
           "rate": 1.0
         }
       ],
-      "index": 219,
-      "config": "configs/0219.txt"
+      "index": 218,
+      "runs": 10,
+      "config": "configs/0218.txt"
     },
     {
       "name": "faults/memory/bit08-stuck-at-0-50.txt",
@@ -3093,8 +3299,9 @@
           "rate": 0.5
         }
       ],
-      "index": 220,
-      "config": "configs/0220.txt"
+      "index": 219,
+      "runs": 10,
+      "config": "configs/0219.txt"
     },
     {
       "name": "faults/memory/bit08-stuck-at-1-50.txt",
@@ -3106,8 +3313,9 @@
           "rate": 0.5
         }
       ],
-      "index": 221,
-      "config": "configs/0221.txt"
+      "index": 220,
+      "runs": 10,
+      "config": "configs/0220.txt"
     },
     {
       "name": "faults/memory/bit08-bit-flip-50.txt",
@@ -3119,8 +3327,9 @@
           "rate": 0.5
         }
       ],
-      "index": 222,
-      "config": "configs/0222.txt"
+      "index": 221,
+      "runs": 10,
+      "config": "configs/0221.txt"
     },
     {
       "name": "faults/memory/bit09-stuck-at-0-100.txt",
@@ -3132,8 +3341,9 @@
           "rate": 1.0
         }
       ],
-      "index": 223,
-      "config": "configs/0223.txt"
+      "index": 222,
+      "runs": 10,
+      "config": "configs/0222.txt"
     },
     {
       "name": "faults/memory/bit09-stuck-at-1-100.txt",
@@ -3145,8 +3355,9 @@
           "rate": 1.0
         }
       ],
-      "index": 224,
-      "config": "configs/0224.txt"
+      "index": 223,
+      "runs": 10,
+      "config": "configs/0223.txt"
     },
     {
       "name": "faults/memory/bit09-bit-flip-100.txt",
@@ -3158,8 +3369,9 @@
           "rate": 1.0
         }
       ],
-      "index": 225,
-      "config": "configs/0225.txt"
+      "index": 224,
+      "runs": 10,
+      "config": "configs/0224.txt"
     },
     {
       "name": "faults/memory/bit09-stuck-at-0-50.txt",
@@ -3171,8 +3383,9 @@
           "rate": 0.5
         }
       ],
-      "index": 226,
-      "config": "configs/0226.txt"
+      "index": 225,
+      "runs": 10,
+      "config": "configs/0225.txt"
     },
     {
       "name": "faults/memory/bit09-stuck-at-1-50.txt",
@@ -3184,8 +3397,9 @@
           "rate": 0.5
         }
       ],
-      "index": 227,
-      "config": "configs/0227.txt"
+      "index": 226,
+      "runs": 10,
+      "config": "configs/0226.txt"
     },
     {
       "name": "faults/memory/bit09-bit-flip-50.txt",
@@ -3197,8 +3411,9 @@
           "rate": 0.5
         }
       ],
-      "index": 228,
-      "config": "configs/0228.txt"
+      "index": 227,
+      "runs": 10,
+      "config": "configs/0227.txt"
     },
     {
       "name": "faults/memory/bit10-stuck-at-0-100.txt",
@@ -3210,8 +3425,9 @@
           "rate": 1.0
         }
       ],
-      "index": 229,
-      "config": "configs/0229.txt"
+      "index": 228,
+      "runs": 10,
+      "config": "configs/0228.txt"
     },
     {
       "name": "faults/memory/bit10-stuck-at-1-100.txt",
@@ -3223,8 +3439,9 @@
           "rate": 1.0
         }
       ],
-      "index": 230,
-      "config": "configs/0230.txt"
+      "index": 229,
+      "runs": 10,
+      "config": "configs/0229.txt"
     },
     {
       "name": "faults/memory/bit10-bit-flip-100.txt",
@@ -3236,8 +3453,9 @@
           "rate": 1.0
         }
       ],
-      "index": 231,
-      "config": "configs/0231.txt"
+      "index": 230,
+      "runs": 10,
+      "config": "configs/0230.txt"
     },
     {
       "name": "faults/memory/bit10-stuck-at-0-50.txt",
@@ -3249,8 +3467,9 @@
           "rate": 0.5
         }
       ],
-      "index": 232,
-      "config": "configs/0232.txt"
+      "index": 231,
+      "runs": 10,
+      "config": "configs/0231.txt"
     },
     {
       "name": "faults/memory/bit10-stuck-at-1-50.txt",
@@ -3262,8 +3481,9 @@
           "rate": 0.5
         }
       ],
-      "index": 233,
-      "config": "configs/0233.txt"
+      "index": 232,
+      "runs": 10,
+      "config": "configs/0232.txt"
     },
     {
       "name": "faults/memory/bit10-bit-flip-50.txt",
@@ -3275,21 +3495,9 @@
           "rate": 0.5
         }
       ],
-      "index": 234,
-      "config": "configs/0234.txt"
-    },
-    {
-      "name": "faults/memory-bit11-stuck-at-0.txt",
-      "properties": [
-        {
-          "type": "memory",
-          "fault": "STUCK_AT_0",
-          "bit": 11,
-          "rate": 1.0
-        }
-      ],
-      "index": 235,
-      "config": "configs/0235.txt"
+      "index": 233,
+      "runs": 10,
+      "config": "configs/0233.txt"
     },
     {
       "name": "faults/memory/bit11-stuck-at-0-100.txt",
@@ -3301,21 +3509,9 @@
           "rate": 1.0
         }
       ],
-      "index": 236,
-      "config": "configs/0236.txt"
-    },
-    {
-      "name": "faults/memory-bit11-stuck-at-1.txt",
-      "properties": [
-        {
-          "type": "memory",
-          "fault": "STUCK_AT_1",
-          "bit": 11,
-          "rate": 1.0
-        }
-      ],
-      "index": 237,
-      "config": "configs/0237.txt"
+      "index": 234,
+      "runs": 10,
+      "config": "configs/0234.txt"
     },
     {
       "name": "faults/memory/bit11-stuck-at-1-100.txt",
@@ -3327,8 +3523,9 @@
           "rate": 1.0
         }
       ],
-      "index": 238,
-      "config": "configs/0238.txt"
+      "index": 235,
+      "runs": 10,
+      "config": "configs/0235.txt"
     },
     {
       "name": "faults/memory/bit11-bit-flip-100.txt",
@@ -3340,8 +3537,9 @@
           "rate": 1.0
         }
       ],
-      "index": 239,
-      "config": "configs/0239.txt"
+      "index": 236,
+      "runs": 10,
+      "config": "configs/0236.txt"
     },
     {
       "name": "faults/memory/bit11-stuck-at-0-50.txt",
@@ -3353,8 +3551,9 @@
           "rate": 0.5
         }
       ],
-      "index": 240,
-      "config": "configs/0240.txt"
+      "index": 237,
+      "runs": 10,
+      "config": "configs/0237.txt"
     },
     {
       "name": "faults/memory/bit11-stuck-at-1-50.txt",
@@ -3366,21 +3565,9 @@
           "rate": 0.5
         }
       ],
-      "index": 241,
-      "config": "configs/0241.txt"
-    },
-    {
-      "name": "faults/memory-bit11-flip.txt",
-      "properties": [
-        {
-          "type": "memory",
-          "fault": "BIT_FLIP",
-          "bit": 11,
-          "rate": 0.5
-        }
-      ],
-      "index": 242,
-      "config": "configs/0242.txt"
+      "index": 238,
+      "runs": 10,
+      "config": "configs/0238.txt"
     },
     {
       "name": "faults/memory/bit11-bit-flip-50.txt",
@@ -3392,35 +3579,54 @@
           "rate": 0.5
         }
       ],
-      "index": 243,
-      "config": "configs/0243.txt"
+      "index": 239,
+      "runs": 10,
+      "config": "configs/0239.txt"
     },
     {
-      "name": "faults/branch-predictor-100-percent.txt",
+      "name": "faults/branch-resolution-bit-flip-50.txt",
       "properties": [
         {
-          "type": "branch",
-          "rate": 1.0
-        }
-      ],
-      "index": 244,
-      "config": "configs/0244.txt"
-    },
-    {
-      "name": "faults/branch-predictor-50-percent.txt",
-      "properties": [
-        {
-          "type": "branch",
+          "type": "branch_resolution",
+          "fault": "BIT_FLIP",
           "rate": 0.5
         }
       ],
-      "index": 245,
-      "config": "configs/0245.txt"
+      "index": 240,
+      "runs": 100,
+      "config": "configs/0240.txt"
+    },
+    {
+      "name": "faults/branch-resolution-stuck-at-0-50.txt",
+      "properties": [
+        {
+          "type": "branch_resolution",
+          "fault": "STUCK_AT_0",
+          "rate": 0.5
+        }
+      ],
+      "index": 241,
+      "runs": 100,
+      "config": "configs/0241.txt"
+    },
+    {
+      "name": "faults/branch-resolution-stuck-at-1-50.txt",
+      "properties": [
+        {
+          "type": "branch_resolution",
+          "fault": "STUCK_AT_1",
+          "rate": 0.5
+        }
+      ],
+      "index": 242,
+      "runs": 100,
+      "config": "configs/0242.txt"
     },
     {
       "name": "no_fault",
       "properties": [],
-      "index": 246,
+      "index": 243,
+      "runs": 10,
       "config": null
     }
   ]

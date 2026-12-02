@@ -24,6 +24,10 @@ FIELD_ORDER = {"valid": 0, "modified": 1, "tag": 2, "id": 3}
 TYPE_ORDER = {"STUCK_AT_0": 0, "STUCK_AT_1": 1, "BIT_FLIP": 2}
 
 
+class RemovedPredictorFault(ValueError):
+    pass
+
+
 def fault_properties(text):
     """Describe all blocks as the simulator sees them, including default rates."""
     blocks = []
@@ -44,6 +48,9 @@ def fault_properties(text):
         raise ValueError("Empty fault file")
     for block in blocks:
         kind = block["type"]
+        if kind == "branch":
+            raise RemovedPredictorFault("type = branch is the removed predictor fault; "
+                                        "use a type = branch_resolution configuration instead")
         if kind in ("cache", "memory"):
             if "fault" not in block or "bit" not in block or (kind == "cache" and "field" not in block):
                 raise ValueError("Fault file is missing required properties")
@@ -125,7 +132,16 @@ def prepare(args):
             name = str(path.relative_to(ROOT))
         except ValueError:
             name = str(path)
-        states.append({"name": name, "properties": fault_properties(content), "content": content})
+        try:
+            properties = fault_properties(content)
+        except RemovedPredictorFault as exc:
+            if args.fault:
+                raise ValueError(f"{path}: {exc}") from exc
+            print(f"Skipping obsolete predictor fault {path}", flush=True)
+            continue
+        states.append({"name": name, "properties": properties, "content": content})
+    if not states:
+        raise ValueError("No supported fault files found")
     states.sort(key=fault_sort_key)
     states.append({"name": "no_fault", "properties": [], "content": None})
     campaign.mkdir(parents=True, exist_ok=True)

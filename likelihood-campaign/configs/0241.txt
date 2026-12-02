@@ -1,4 +1,3 @@
-type = memory
-fault = STUCK_AT_1
-bit = 11
+type = branch_resolution
+fault = STUCK_AT_0
 rate = 0.5

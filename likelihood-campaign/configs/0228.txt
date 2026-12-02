@@ -1,4 +1,4 @@
 type = memory
-fault = BIT_FLIP
-bit = 9
-rate = 0.5
+fault = STUCK_AT_0
+bit = 10
+rate = 1.0

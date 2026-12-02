@@ -1,4 +1,4 @@
-# Force page-offset bit 11 to one on every backing-memory access.
 type = memory
-fault = STUCK_AT_1
+fault = STUCK_AT_0
 bit = 11
+rate = 0.5
